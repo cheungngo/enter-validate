@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-202"
+primary = ["correct_non_identification_rate", "bounded_loss_inequality_validity"]
+secondary = ["bound_informativeness", "discretisation_sensitivity"]
+report_uncertainty_intervals = true

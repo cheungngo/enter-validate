@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-201",
+    "title": "Directional Polygenic Score Transfer",
+    "mode": "empirical",
+    "seed": 103201
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "pgs_catalog_scores": {
+        "source": "public_open_access",
+        "dataset_id": "PGS_CATALOG_SCORES"
+      },
+      "1000g_phase3": {
+        "source": "public_open_access",
+        "dataset_id": "1000G_PHASE3"
+      },
+      "1000g_30x": {
+        "source": "public_open_access",
+        "dataset_id": "1000G_30X"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_201_validate",
+        "engine": "prs",
+        "method_id": "validate.ev-201",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "SHIELD-R3",
+          "priority": "P0"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "study_id": "EV-301",
+  "missing_edge_semantics": "UNKNOWN_DEPENDENCE",
+  "primary_datasets": [
+    "GWAS_CATALOG_SUMSTATS",
+    "1000G_PHASE3"
+  ],
+  "secondary_datasets": [
+    "1000G_30X"
+  ],
+  "requires_overlap_audit": true
+}

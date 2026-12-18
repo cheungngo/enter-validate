@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-203"
+primary = ["exact_redundant_score_detection", "false_component_uniqueness_count"]
+secondary = ["score_matrix_rank", "effective_rank", "condition_number", "score_permutation_invariance"]
+report_uncertainty_intervals = true

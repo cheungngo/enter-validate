@@ -1,0 +1,10 @@
+{
+  "study_id": "EV-204",
+  "missing_edge_semantics": "UNKNOWN_DEPENDENCE",
+  "primary_datasets": [
+    "PGS_CATALOG_EVALUATIONS",
+    "PGS_CATALOG_SCORES"
+  ],
+  "secondary_datasets": [],
+  "requires_overlap_audit": true
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-303",
+    "title": "Fine-Mapping Edge Reliability",
+    "mode": "empirical",
+    "seed": 103303
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "geuvadis": {
+        "source": "public_open_access",
+        "dataset_id": "GEUVADIS"
+      },
+      "1000g_phase3": {
+        "source": "public_open_access",
+        "dataset_id": "1000G_PHASE3"
+      },
+      "eqtl_catalogue_r8": {
+        "source": "public_open_access",
+        "dataset_id": "EQTL_CATALOGUE_R8"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_303_validate",
+        "engine": "core",
+        "method_id": "validate.ev-303",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "SHIELD-R4",
+          "priority": "P1"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

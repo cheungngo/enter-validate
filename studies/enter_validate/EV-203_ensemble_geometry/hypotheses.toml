@@ -1,0 +1,12 @@
+[study]
+id = "EV-203"
+
+[[hypotheses]]
+id = "EV-203-H1"
+statement = "Multi-score PGS matrices S exhibit collinearity and small singular values making ensemble weights non-identifiable."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-203-H2"
+statement = "assess_stacking_geometry detects 100% of exact redundant scores with 0 false component-uniqueness certifications."
+falsifiable = true

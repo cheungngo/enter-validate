@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-204"
+primary = ["metric_separation_compliance", "overlap_classification_completeness"]
+secondary = ["within_score_transport_heterogeneity"]
+report_uncertainty_intervals = true

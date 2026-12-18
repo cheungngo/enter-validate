@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-302",
+    "title": "Evidence Network Dependence",
+    "mode": "empirical",
+    "seed": 103302
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "gwas_catalog_sumstats": {
+        "source": "public_open_access",
+        "dataset_id": "GWAS_CATALOG_SUMSTATS"
+      },
+      "eqtl_catalogue_r8": {
+        "source": "public_open_access",
+        "dataset_id": "EQTL_CATALOGUE_R8"
+      },
+      "gtex_v8_public_sumstats": {
+        "source": "public_open_access",
+        "dataset_id": "GTEX_V8_PUBLIC_SUMSTATS"
+      },
+      "pgs_catalog_evaluations": {
+        "source": "public_open_access",
+        "dataset_id": "PGS_CATALOG_EVALUATIONS"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_302_validate",
+        "engine": "magma",
+        "method_id": "validate.ev-302",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "SHIELD-R2 / SHIELD-R7",
+          "priority": "P1"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

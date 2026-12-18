@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-304",
+    "title": "Spectral and Transfer Certification",
+    "mode": "empirical",
+    "seed": 103304
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "1000g_phase3": {
+        "source": "public_open_access",
+        "dataset_id": "1000G_PHASE3"
+      },
+      "geuvadis": {
+        "source": "public_open_access",
+        "dataset_id": "GEUVADIS"
+      },
+      "pgs_catalog_scores": {
+        "source": "public_open_access",
+        "dataset_id": "PGS_CATALOG_SCORES"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_304_validate",
+        "engine": "core",
+        "method_id": "validate.ev-304",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "SHIELD-R5 / SHIELD-R6",
+          "priority": "P0"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+[acceptance]
+study_id = "EV-302"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+max_fabricated_independent_replication = 0

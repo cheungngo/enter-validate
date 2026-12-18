@@ -1,0 +1,12 @@
+[study]
+id = "EV-204"
+
+[[hypotheses]]
+id = "EV-204-H1"
+statement = "Published PGS evaluations separate cleanly into comparable, conditionally comparable, incompatible, and overlapping classes."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-204-H2"
+statement = "Incompatible metrics (incremental R2, total R2, AUROC, OR/SD, HR/SD) are never combined."
+falsifiable = true

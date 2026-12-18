@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-204",
+    "title": "Published PRS Performance Transportability",
+    "mode": "empirical",
+    "seed": 103204
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "pgs_catalog_evaluations": {
+        "source": "public_open_access",
+        "dataset_id": "PGS_CATALOG_EVALUATIONS"
+      },
+      "pgs_catalog_scores": {
+        "source": "public_open_access",
+        "dataset_id": "PGS_CATALOG_SCORES"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_204_validate",
+        "engine": "prs",
+        "method_id": "validate.ev-204",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "ENTER-PRS",
+          "priority": "P1"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

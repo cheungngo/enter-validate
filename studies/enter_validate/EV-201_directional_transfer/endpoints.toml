@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-201"
+primary = ["variant_coverage", "absolute_weight_coverage", "directional_contract_compliance"]
+secondary = ["score_variance", "distributional_shift"]
+report_uncertainty_intervals = true

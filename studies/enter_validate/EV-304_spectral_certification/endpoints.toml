@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-304"
+primary = ["cross_engine_mathematical_invariance", "reference_agreement_rate"]
+secondary = ["transfer_contract_consistency"]
+report_uncertainty_intervals = true

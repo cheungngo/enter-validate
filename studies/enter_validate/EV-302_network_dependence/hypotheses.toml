@@ -1,0 +1,12 @@
+[study]
+id = "EV-302"
+
+[[hypotheses]]
+id = "EV-302-H1"
+statement = "EvidenceGraph preserves missing overlap edges as UNKNOWN_DEPENDENCE and detects shared-donor/multi-method reuse."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-302-H2"
+statement = "Zero fabricated independent replications occur across adjudicated dependency cases."
+falsifiable = true

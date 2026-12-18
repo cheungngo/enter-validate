@@ -1,0 +1,5 @@
+[acceptance]
+study_id = "EV-303"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+max_silent_sign_flip_masking = 0

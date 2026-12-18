@@ -1,0 +1,6 @@
+[acceptance]
+study_id = "EV-204"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+max_incompatible_metric_merges = 0
+max_unflagged_training_overlap = 0

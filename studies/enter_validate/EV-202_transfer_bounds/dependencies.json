@@ -1,0 +1,13 @@
+{
+  "study_id": "EV-202",
+  "missing_edge_semantics": "UNKNOWN_DEPENDENCE",
+  "primary_datasets": [
+    "PGS_CATALOG_SCORES",
+    "1000G_PHASE3",
+    "GEUVADIS"
+  ],
+  "secondary_datasets": [
+    "PGS_CATALOG_EVALUATIONS"
+  ],
+  "requires_overlap_audit": true
+}

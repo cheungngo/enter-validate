@@ -1,0 +1,4 @@
+[comparators]
+study_id = "EV-202"
+pinned_ids = ["COMP-PRS-WEIGHTED"]
+reference_is_causal_ground_truth = false

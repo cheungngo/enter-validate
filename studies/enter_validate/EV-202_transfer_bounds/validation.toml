@@ -1,0 +1,51 @@
+[study]
+id = "EV-202"
+name = "Bounded-Loss Distributional Shift"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 2
+manuscript = "M4"
+seed = 103202
+
+[scope]
+package = "enter-prs"
+research_programme = "SHIELD-R3 / SHIELD-R6"
+validation_type = "contract_and_geometry"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["PGS_CATALOG_SCORES", "1000G_PHASE3", "GEUVADIS"]
+secondary = ["PGS_CATALOG_EVALUATIONS"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 445
+partition_unit = "held_out_donor"
+
+[endpoints]
+primary = ["correct_non_identification_rate", "bounded_loss_inequality_validity"]
+secondary = ["bound_informativeness", "discretisation_sensitivity"]
+
+[acceptance]
+max_marginal_substituted_for_joint = 0
+min_bounded_loss_validity = 1.0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

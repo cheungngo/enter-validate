@@ -1,0 +1,12 @@
+[study]
+id = "EV-201"
+
+[[hypotheses]]
+id = "EV-201-H1"
+statement = "Ordered 5x4=20 directional comparisons per score preserve asymmetric contract semantics."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-201-H2"
+statement = "1000G genotype distributions alone never certify disease prediction accuracy."
+falsifiable = true

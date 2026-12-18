@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-303"
+primary = ["edge_discrepancy_detection_rate", "false_positive_edge_quarantine_rate"]
+secondary = ["incremental_value_over_locus_wide"]
+report_uncertainty_intervals = true

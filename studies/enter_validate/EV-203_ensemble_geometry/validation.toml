@@ -1,0 +1,54 @@
+[study]
+id = "EV-203"
+name = "Polygenic Ensemble Identifiability"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 1
+manuscript = "M4"
+seed = 103203
+
+[scope]
+package = "enter-prs"
+research_programme = "ENTER-PRS"
+validation_type = "diagnostic"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["PGS_CATALOG_SCORES", "1000G_PHASE3"]
+secondary = ["1000G_30X"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 50
+partition_unit = "score_family_evaluation_panel_cluster"
+
+[endpoints]
+primary = ["exact_redundant_score_detection", "false_component_uniqueness_count"]
+secondary = ["score_matrix_rank", "effective_rank", "condition_number", "score_permutation_invariance"]
+
+[acceptance]
+min_exact_redundant_score_detection = 1.0
+max_false_component_uniqueness_certification = 0
+min_score_permutation_invariance = 1.0
+min_rank_tolerance_disclosure = 1.0
+min_prediction_weight_separation = 1.0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-302"
+primary = ["evidence_inflation", "fabricated_independent_replication_count"]
+secondary = ["lineage_reconstruction_accuracy", "unknown_dependence_propagation_rate"]
+report_uncertainty_intervals = true

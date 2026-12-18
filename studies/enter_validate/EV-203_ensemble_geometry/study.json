@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-203",
+    "title": "Polygenic Ensemble Identifiability",
+    "mode": "empirical",
+    "seed": 103203
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "pgs_catalog_scores": {
+        "source": "public_open_access",
+        "dataset_id": "PGS_CATALOG_SCORES"
+      },
+      "1000g_phase3": {
+        "source": "public_open_access",
+        "dataset_id": "1000G_PHASE3"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_203_validate",
+        "engine": "prs",
+        "method_id": "validate.ev-203",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "ENTER-PRS",
+          "priority": "P0"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

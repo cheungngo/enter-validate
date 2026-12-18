@@ -1,0 +1,51 @@
+[study]
+id = "EV-304"
+name = "Spectral and Transfer Certification"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 1
+manuscript = "M2"
+seed = 103304
+
+[scope]
+package = "enter-core"
+research_programme = "SHIELD-R5 / SHIELD-R6"
+validation_type = "metamorphic_and_diagnostic"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["1000G_PHASE3", "GEUVADIS", "PGS_CATALOG_SCORES"]
+secondary = ["GWAS_CATALOG_SUMSTATS"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 1000
+partition_unit = "locus_reference_panel_cluster"
+
+[endpoints]
+primary = ["cross_engine_mathematical_invariance", "reference_agreement_rate"]
+secondary = ["transfer_contract_consistency"]
+
+[acceptance]
+min_cross_engine_mathematical_invariance = 1.0
+min_reference_agreement_rate = 0.999
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

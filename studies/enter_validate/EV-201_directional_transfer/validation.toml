@@ -1,0 +1,51 @@
+[study]
+id = "EV-201"
+name = "Directional Polygenic Score Transfer"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 2
+manuscript = "M4"
+seed = 103201
+
+[scope]
+package = "enter-prs"
+research_programme = "SHIELD-R3"
+validation_type = "contract_and_geometry"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["PGS_CATALOG_SCORES", "1000G_PHASE3", "1000G_30X"]
+secondary = ["PGS_CATALOG_EVALUATIONS"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 1000
+partition_unit = "score_family_evaluation_panel_cluster"
+
+[endpoints]
+primary = ["variant_coverage", "absolute_weight_coverage", "directional_contract_compliance"]
+secondary = ["score_variance", "distributional_shift"]
+
+[acceptance]
+max_symmetric_transfer_assumptions = 0
+max_outcome_free_transfer_claims = 0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

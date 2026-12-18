@@ -1,0 +1,12 @@
+[study]
+id = "EV-301"
+
+[[hypotheses]]
+id = "EV-301-H1"
+statement = "Weak local heritability denominators destabilize local genetic correlation estimates r_g."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-301-H2"
+statement = "SHIELD-R1 diagnostics abstain when local heritability support is insufficient."
+falsifiable = true

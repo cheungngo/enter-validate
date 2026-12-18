@@ -1,0 +1,6 @@
+[acceptance]
+study_id = "EV-304"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+min_cross_engine_mathematical_invariance = 1.0
+min_reference_agreement_rate = 0.999

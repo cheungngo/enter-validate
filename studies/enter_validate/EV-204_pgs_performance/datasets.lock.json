@@ -1,0 +1,21 @@
+{
+  "study_id": "EV-204",
+  "public_only": true,
+  "synthetic_fallback": false,
+  "datasets": [
+    {
+      "dataset_id": "PGS_CATALOG_EVALUATIONS",
+      "role": "primary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    },
+    {
+      "dataset_id": "PGS_CATALOG_SCORES",
+      "role": "primary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    }
+  ]
+}

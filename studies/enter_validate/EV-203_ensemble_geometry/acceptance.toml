@@ -1,0 +1,9 @@
+[acceptance]
+study_id = "EV-203"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+min_exact_redundant_score_detection = 1.0
+max_false_component_uniqueness_certification = 0
+min_score_permutation_invariance = 1.0
+min_rank_tolerance_disclosure = 1.0
+min_prediction_weight_separation = 1.0

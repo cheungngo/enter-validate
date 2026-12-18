@@ -1,0 +1,12 @@
+[study]
+id = "EV-304"
+
+[[hypotheses]]
+id = "EV-304-H1"
+statement = "Identical mathematical matrices yield invariant rank, inertia, PSD, condition number, and effective dimension across LD, molecular, and PRS domains."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-304-H2"
+statement = "Transfer certification consistently separates feature shift from joint-distribution shift."
+falsifiable = true

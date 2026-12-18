@@ -1,0 +1,12 @@
+[analysis_plan]
+study_id = "EV-302"
+genome_build = "GRCh38"
+partition_unit = "independent_study_or_cohort_lineage"
+target_units = 100
+development_fraction = 0.40
+validation_fraction = 0.30
+locked_test_fraction = 0.30
+confirmatory_multiple_testing = "holm"
+exploratory_multiple_testing = "benjamini_hochberg_fdr"
+confidence_level = 0.95
+seed = 103302

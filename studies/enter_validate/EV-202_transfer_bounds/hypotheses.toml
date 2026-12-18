@@ -1,0 +1,12 @@
+[study]
+id = "EV-202"
+
+[[hypotheses]]
+id = "EV-202-H1"
+statement = "Arm A (1000G + PGS weights) withholds unsupported disease-risk bounds because joint TV(P^T_XY, P^S_XY) is unavailable."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-202-H2"
+statement = "Arm B (GEUVADIS matched expression) directly verifies |R_T(f) - R_S(f)| <= B * TV(P^T_XY, P^S_XY)."
+falsifiable = true

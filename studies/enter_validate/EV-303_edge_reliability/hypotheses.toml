@@ -1,0 +1,12 @@
+[study]
+id = "EV-303"
+
+[[hypotheses]]
+id = "EV-303-H1"
+statement = "Local edge-level diagnostics localize consequential LD discrepancies better than locus-wide summaries alone."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-303-H2"
+statement = "Diagnostics distinguish data incompatibility from numerical error and biological heterogeneity."
+falsifiable = true

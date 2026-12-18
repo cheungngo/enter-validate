@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-301"
+primary = ["insufficient_local_info_rate", "unsupported_correlation_claims"]
+secondary = ["ld_sensitivity", "lava_reference_agreement"]
+report_uncertainty_intervals = true

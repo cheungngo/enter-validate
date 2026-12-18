@@ -1,0 +1,50 @@
+[study]
+id = "EV-302"
+name = "Evidence Network Dependence"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P1"
+phase = 3
+manuscript = "M5"
+seed = 103302
+
+[scope]
+package = "enter-magma"
+research_programme = "SHIELD-R2 / SHIELD-R7"
+validation_type = "audit"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["GWAS_CATALOG_SUMSTATS", "EQTL_CATALOGUE_R8", "GTEX_V8_PUBLIC_SUMSTATS", "PGS_CATALOG_EVALUATIONS"]
+secondary = ["1000G_PHASE3", "1000G_30X"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 100
+partition_unit = "independent_study_or_cohort_lineage"
+
+[endpoints]
+primary = ["evidence_inflation", "fabricated_independent_replication_count"]
+secondary = ["lineage_reconstruction_accuracy", "unknown_dependence_propagation_rate"]
+
+[acceptance]
+max_fabricated_independent_replication = 0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

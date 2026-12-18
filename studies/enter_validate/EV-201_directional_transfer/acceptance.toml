@@ -1,0 +1,6 @@
+[acceptance]
+study_id = "EV-201"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+max_symmetric_transfer_assumptions = 0
+max_outcome_free_transfer_claims = 0
