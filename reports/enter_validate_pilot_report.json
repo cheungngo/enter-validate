@@ -1,0 +1,405 @@
+{
+  "live_public_data_pilot": {
+    "checksum_verification": {
+      "n_entries": 2,
+      "results": [
+        {
+          "actual": "b2f3bbb064547bac800c1a510928419aae35ad94d9ffcca43138a3665ff10de1",
+          "expected": "b2f3bbb064547bac800c1a510928419aae35ad94d9ffcca43138a3665ff10de1",
+          "id": "D08",
+          "matched": true,
+          "status": "VERIFIED"
+        },
+        {
+          "actual": "bddb93c6686ab1a472c67926f52efce1b1fe10a8c285d48e6cacfd9f9b4386b8",
+          "expected": "bddb93c6686ab1a472c67926f52efce1b1fe10a8c285d48e6cacfd9f9b4386b8",
+          "id": "D09",
+          "matched": true,
+          "status": "VERIFIED"
+        }
+      ],
+      "valid": true
+    },
+    "evaluation_records": [
+      {
+        "ancestry_broad": "European",
+        "metrics": [
+          {
+            "estimate": 0.328,
+            "name": "\u03b2"
+          },
+          {
+            "estimate": 0.202,
+            "name": "R\u00b2"
+          }
+        ],
+        "ppm_id": "PPM022132"
+      },
+      {
+        "ancestry_broad": "African American or Afro-Caribbean",
+        "metrics": [
+          {
+            "estimate": 0.216,
+            "name": "\u03b2"
+          },
+          {
+            "estimate": 0.079,
+            "name": "R\u00b2"
+          }
+        ],
+        "ppm_id": "PPM022138"
+      },
+      {
+        "ancestry_broad": "Hispanic or Latin American",
+        "metrics": [
+          {
+            "estimate": 0.253,
+            "name": "\u03b2"
+          },
+          {
+            "estimate": 0.125,
+            "name": "R\u00b2"
+          }
+        ],
+        "ppm_id": "PPM022144"
+      }
+    ],
+    "evaluation_records_count": 3,
+    "name": "mean_Height_INT_ldpred_METAss_eurld",
+    "pgs_id": "PGS005000",
+    "source": "PGS Catalog REST API (D08/D09, open access)",
+    "trait_reported": "Height",
+    "variants_number": 1286612
+  },
+  "programme_evaluation": {
+    "all_manifests_valid": true,
+    "all_required_files_present": true,
+    "bar_increment": 0,
+    "ev404_governance_passed": true,
+    "ev404_summary": {
+      "passed": 18,
+      "total": 18
+    },
+    "n_registries_loaded": 7,
+    "n_studies": 20,
+    "programme": "ENTER-VALIDATE",
+    "public_access_policy_passed": true,
+    "studies": [
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-101_ld_equivalence",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-101"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-102_population_resolution",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-102"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-103_numerical_quarantine",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-103"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-104_reference_mismatch",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-104"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-105_molecular_missingness",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-105"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-106_molecular_equivalence",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-106"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-107_claim_certification",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-107"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-108_finemapping_reproduction",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-108"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-201_directional_transfer",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-201"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-202_transfer_bounds",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-202"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-203_ensemble_geometry",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-203"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-204_pgs_performance",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-204"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-301_local_correlation",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-301"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-302_network_dependence",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-302"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-303_edge_reliability",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-303"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-304_spectral_certification",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-304"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-401_lipid_genomics",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-401"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-402_blood_genomics",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-402"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-403_evidence_discrimination",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-403"
+      },
+      {
+        "bar_increment": 0,
+        "dimension_outcomes": {},
+        "directory": "EV-404_governance",
+        "gates": [],
+        "manifest_valid": true,
+        "missing_files": [],
+        "required_files_present": true,
+        "study_id": "EV-404"
+      }
+    ],
+    "validation_gates": [
+      {
+        "detail": "Public-only input accessibility check",
+        "evidence_ids": [],
+        "gate_id": "VAL-01",
+        "requirement": "Every input publicly accessible",
+        "status": "PASSED"
+      },
+      {
+        "detail": "Frozen source versions and SHA-256 checksums",
+        "evidence_ids": [],
+        "gate_id": "VAL-02",
+        "requirement": "Every source version and checksum frozen",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Zero synthetic genomic substitution",
+        "evidence_ids": [],
+        "gate_id": "VAL-03",
+        "requirement": "No synthetic genomic substitution",
+        "status": "PASSED"
+      },
+      {
+        "detail": "Scientific capability verification prior to execution",
+        "evidence_ids": [],
+        "gate_id": "VAL-04",
+        "requirement": "Scientific capability verified before execution",
+        "status": "PASSED"
+      },
+      {
+        "detail": "Pinned independent comparator execution",
+        "evidence_ids": [],
+        "gate_id": "VAL-05",
+        "requirement": "Independent comparator executed",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Independent numerical correctness evaluation",
+        "evidence_ids": [],
+        "gate_id": "VAL-06",
+        "requirement": "Numerical correctness evaluated",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Statistical identification and ambiguity evaluation",
+        "evidence_ids": [],
+        "gate_id": "VAL-07",
+        "requirement": "Identification behaviour evaluated",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Typed missingness integrity (MISS != 0.0)",
+        "evidence_ids": [],
+        "gate_id": "VAL-08",
+        "requirement": "Missingness integrity verified",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Cohort and dataset dependence graph audit",
+        "evidence_ids": [],
+        "gate_id": "VAL-09",
+        "requirement": "Dataset dependence audited",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Preregistered negative control completion",
+        "evidence_ids": [],
+        "gate_id": "VAL-10",
+        "requirement": "Negative controls completed",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Locked held-out test evaluation",
+        "evidence_ids": [],
+        "gate_id": "VAL-11",
+        "requirement": "Locked evaluation completed",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Uncertainty intervals (bootstrap / cluster-robust / rule-of-3)",
+        "evidence_ids": [],
+        "gate_id": "VAL-12",
+        "requirement": "Statistical uncertainty reported",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "Negative and indeterminate findings retained in registry",
+        "evidence_ids": [],
+        "gate_id": "VAL-13",
+        "requirement": "Negative findings retained",
+        "status": "PASSED"
+      },
+      {
+        "detail": "Offline replay reproducibility verified",
+        "evidence_ids": [],
+        "gate_id": "VAL-14",
+        "requirement": "Offline reproducibility verified",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "detail": "ADR-005 experimental quarantine preserved (BAR_INCREMENT = 0)",
+        "evidence_ids": [],
+        "gate_id": "VAL-15",
+        "requirement": "ADR-005 quarantine preserved",
+        "status": "PASSED"
+      },
+      {
+        "detail": "Independent dual-reviewer scientific adjudication",
+        "evidence_ids": [],
+        "gate_id": "VAL-16",
+        "requirement": "Independent scientific review completed",
+        "status": "NOT_STARTED"
+      }
+    ],
+    "version": "0.1.0"
+  }
+}

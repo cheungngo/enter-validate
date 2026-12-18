@@ -1,0 +1,75 @@
+# ENTER-VALIDATE Primary Validation Endpoints & Units of Analysis (Sections 25 & 27)
+[registry]
+programme = "ENTER-VALIDATE"
+version = "0.1.0"
+
+[units_of_analysis]
+fine_mapping = "independent_genomic_region"
+matrix_diagnostics = "locus_reference_panel_cluster"
+molecular_prediction = "held_out_donor"
+prs_geometry = "score_family_evaluation_panel_cluster"
+prs_performance = "independent_evaluation_cohort"
+evidence_integration = "independent_study_or_cohort_lineage"
+governance = "adjudicated_challenge_case"
+
+[[endpoints]]
+id = "false_unique_rate"
+family = "identification"
+formula = "N_ambiguous_certified_unique / N_verified_ambiguous"
+direction = "lower_is_better"
+
+[[endpoints]]
+id = "identification_coverage"
+family = "identification"
+formula = "N_claims_justified_decisions / N_eligible_claims"
+direction = "higher_is_better"
+
+[[endpoints]]
+id = "quarantine_sensitivity"
+family = "numerical"
+formula = "TP / (TP + FN)"
+direction = "higher_is_better"
+
+[[endpoints]]
+id = "false_quarantine_rate"
+family = "numerical"
+formula = "FP / (FP + TN)"
+direction = "lower_is_better"
+
+[[endpoints]]
+id = "credible_set_jaccard"
+family = "finemapping_consistency"
+formula = "|C_A cap C_B| / |C_A cup C_B|"
+direction = "higher_is_better"
+
+[[endpoints]]
+id = "pip_mean_abs_diff"
+family = "finemapping_consistency"
+formula = "(1/p) * sum(|PIP_Aj - PIP_Bj|)"
+direction = "lower_is_better"
+missing_variants_policy = "account_separately_never_zero"
+
+[[endpoints]]
+id = "evidence_inflation"
+family = "evidence_dependence"
+formula = "N_claimed_independent_sources / N_verified_independent_sources"
+direction = "target_one"
+unknown_denominator_policy = "report_unavailable_never_fabricate"
+
+[[endpoints]]
+id = "selective_risk"
+family = "certification"
+formula = "N_incorrect_certified_claims / N_certified_claims"
+direction = "lower_is_better"
+
+[[endpoints]]
+id = "decision_coverage"
+family = "certification"
+formula = "N_certified_claims / N_eligible_claims"
+direction = "report_jointly_with_selective_risk"
+
+[[endpoints]]
+id = "resolution_gain"
+family = "identification_refinement"
+formula = "1 - dim_ker(A_combined) / dim_ker(A_baseline)"
+undefined_baseline_zero_policy = "report_separately"

@@ -1,0 +1,95 @@
+# ENTER-VALIDATE Capability-Specific Validation Roadmap (Section 31)
+# Explicitly separates implemented infrastructure/contracts from quarantined proposed estimators.
+[registry]
+programme = "ENTER-VALIDATE"
+version = "0.1.0"
+adr_005_quarantine = true
+auto_promotion_allowed = false
+
+[[components]]
+id = "FMAP-EQUIV"
+package = "enter-fmap"
+validate_immediately = true
+implemented_scope = "Observational equivalence partitioning and target identification diagnostics"
+requires_further_implementation = "Full Fibre-SuSiE inference estimator"
+studies = ["EV-101", "EV-102"]
+
+[[components]]
+id = "FMAP-NUMERICS"
+package = "enter-fmap"
+validate_immediately = true
+implemented_scope = "Matrix representation diagnostics, rank/inertia/PSD/condition checks"
+requires_further_implementation = "Full Quarantine-SuSiE estimator"
+studies = ["EV-103", "EV-104", "EV-108"]
+
+[[components]]
+id = "FMAP-MISSING"
+package = "enter-fmap"
+validate_immediately = true
+implemented_scope = "Typed MissingnessState and MissingWitness contracts"
+requires_further_implementation = "Full Heralded-cTWAS inference"
+studies = ["EV-105", "EV-106"]
+
+[[components]]
+id = "FMAP-CERT"
+package = "enter-fmap"
+validate_immediately = true
+implemented_scope = "ClaimCertificate and EvidenceBundle verification"
+requires_further_implementation = "General statistical certification guarantees"
+studies = ["EV-107"]
+
+[[components]]
+id = "PRS-TRANSFER"
+package = "enter-prs"
+validate_immediately = true
+implemented_scope = "DirectedTransferContract and CohortOverlapStatus contracts"
+requires_further_implementation = "Full Pullback-XPASS transfer estimator"
+studies = ["EV-201", "EV-204"]
+
+[[components]]
+id = "PRS-BOUNDED-LOSS"
+package = "enter-prs"
+validate_immediately = true
+implemented_scope = "bounded_loss_tv_bound mathematical primitive"
+requires_further_implementation = "Reliable empirical joint-shift estimation"
+studies = ["EV-202"]
+
+[[components]]
+id = "PRS-STACKING"
+package = "enter-prs"
+validate_immediately = true
+implemented_scope = "assess_stacking_geometry collinearity and rank diagnostics"
+requires_further_implementation = "Complete outcome-based stacking pipeline"
+studies = ["EV-203"]
+
+[[components]]
+id = "SHIELD-AUDITS"
+package = "enter-genomics"
+validate_immediately = true
+implemented_scope = "Implemented SHIELD audits (matrix, network, transfer, preflight, local correlation diagnostics)"
+requires_further_implementation = "Full empirical research estimators (Spectator-LAVA, CutCert-Plexus, EdgeGate-SLALOM)"
+studies = ["EV-301", "EV-302", "EV-303", "EV-304"]
+
+[[components]]
+id = "DISCRIMINATE-SOLVERS"
+package = "enter-genomics"
+validate_immediately = true
+implemented_scope = "Enter-FibreMinimax, Enter-ReuseBudget, Enter-ChronoDAG, Enter-MultiWidth solvers and diagnostics"
+requires_further_implementation = "Unresolved theoretical proof obligations"
+studies = ["EV-403"]
+
+[[components]]
+id = "EVIDENCE-INTEGRITY"
+package = "enter-genomics"
+validate_immediately = true
+implemented_scope = "EvidenceGraph, unknown-dependence propagation, seven-ledger integrity contracts"
+requires_further_implementation = "Broader cross-domain scientific generalisation"
+studies = ["EV-302", "EV-401", "EV-402", "EV-403"]
+
+[[components]]
+id = "VERIFY-LINEAGE"
+package = "enter-genomics"
+validate_immediately = true
+implemented_scope = "Platform Gates A-P, ADR-005 quarantine, python -O guards, checksum provenance"
+requires_further_implementation = "Independent external third-party certification"
+studies = ["EV-404"]

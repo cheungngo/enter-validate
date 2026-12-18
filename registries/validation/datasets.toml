@@ -1,0 +1,158 @@
+# ENTER-VALIDATE Public Dataset Eligibility Registry (Section 3.1-3.3)
+[registry]
+programme = "ENTER-VALIDATE"
+version = "0.1.0"
+public_only = true
+controlled_access_allowed = false
+synthetic_genomic_data_allowed = false
+bar_increment = 0
+
+[policy]
+permitted_categories = [
+    "open_access_individual_genotypes",
+    "open_access_molecular_expression",
+    "public_gwas_summary_statistics",
+    "public_molecular_qtl_summary_statistics",
+    "public_finemapping_outputs",
+    "public_polygenic_score_weights",
+    "published_aggregate_evaluation_statistics",
+    "public_biological_annotations",
+    "documented_derived_empirical_datasets",
+]
+excluded_categories = [
+    "uk_biobank_controlled_individual",
+    "all_of_us_restricted_individual",
+    "dbgap_controlled_access",
+    "finngen_restricted_individual",
+    "gtex_controlled_individual_genotypes",
+    "proprietary_commercial_reference_panels",
+    "application_or_permission_required",
+    "simulated_phenotypes",
+    "synthetic_genotypes",
+    "artificial_causal_architectures",
+]
+
+[[datasets]]
+id = "D01"
+code = "1000G_PHASE3"
+name = "1000 Genomes Phase 3"
+access_tier = "open_access"
+controlled_access = false
+synthetic = false
+sample_count = 2504
+population_count = 26
+genome_build = "GRCh37_and_GRCh38_liftover"
+primary_application = "LD, matrix geometry, observational equivalence"
+source_url = "https://www.internationalgenome.org/data-portal/data-collection/phase-3"
+license = "Fort Lauderdale / IGSR Open Access"
+
+[[datasets]]
+id = "D02"
+code = "1000G_30X"
+name = "1000 Genomes 30x High-Coverage GRCh38"
+access_tier = "open_access"
+controlled_access = false
+synthetic = false
+sample_count = 3202
+population_count = 26
+genome_build = "GRCh38"
+primary_application = "LD sensitivity and reference-panel evaluation"
+source_url = "https://www.internationalgenome.org/data-portal/data-collection/30x-grch38"
+license = "IGSR Open Access"
+
+[[datasets]]
+id = "D03"
+code = "GEUVADIS"
+name = "GEUVADIS (eQTL Catalogue QTS000013)"
+access_tier = "open_access"
+controlled_access = false
+synthetic = false
+sample_count = 445
+genome_build = "GRCh38"
+primary_application = "Individual-level matched genotype and LCL expression validation"
+source_url = "https://www.ebi.ac.uk/eqtl/Data_access/"
+license = "CC0 / Open Access"
+
+[[datasets]]
+id = "D04"
+code = "EQTL_CATALOGUE_R8"
+name = "eQTL Catalogue Release 8"
+access_tier = "public_summary_statistics"
+controlled_access = false
+synthetic = false
+genome_build = "GRCh38"
+primary_application = "Molecular QTL summary statistics and missingness benchmarking"
+source_url = "https://www.ebi.ac.uk/eqtl/Data_access/"
+license = "CC0"
+
+[[datasets]]
+id = "D05"
+code = "EQTL_CATALOGUE_FINEMAP"
+name = "eQTL Catalogue Fine-Mapping (SuSiE)"
+access_tier = "public_summary_statistics"
+controlled_access = false
+synthetic = false
+genome_build = "GRCh38"
+primary_application = "SuSiE credible sets and fine-mapping reference reproduction"
+source_url = "https://www.ebi.ac.uk/eqtl/Data_access/"
+license = "CC0"
+
+[[datasets]]
+id = "D06"
+code = "GTEX_V8_PUBLIC_SUMSTATS"
+name = "GTEx v8 Public Summary Statistics"
+access_tier = "public_summary_statistics"
+controlled_access = false
+synthetic = false
+genome_build = "GRCh38"
+primary_application = "Cross-tissue molecular evidence (summary statistics only; individual genotypes excluded)"
+source_url = "https://gtexportal.org/home/downloads/adult-gtex/qtl"
+license = "GTEx Open Access Summary Statistics"
+
+[[datasets]]
+id = "D07"
+code = "GWAS_CATALOG_SUMSTATS"
+name = "NHGRI-EBI GWAS Catalog Summary Statistics"
+access_tier = "public_summary_statistics"
+controlled_access = false
+synthetic = false
+genome_build = "GRCh38"
+primary_application = "Genome-wide statistical analyses across lipid and hematological traits"
+source_url = "https://www.ebi.ac.uk/gwas/docs/methods/summary-statistics/"
+license = "Study-specific open license (CC0 / EBI Terms)"
+
+[[datasets]]
+id = "D08"
+code = "PGS_CATALOG_SCORES"
+name = "PGS Catalog Published Polygenic Score Weights"
+access_tier = "public_summary_statistics"
+controlled_access = false
+synthetic = false
+genome_build = "GRCh38"
+primary_application = "PRS portability, directional transfer, and ensemble score geometry"
+source_url = "https://www.pgscatalog.org/rest/"
+license = "EBI Open Access / CC BY 4.0"
+
+[[datasets]]
+id = "D09"
+code = "PGS_CATALOG_EVALUATIONS"
+name = "PGS Catalog Evaluation Metadata"
+access_tier = "public_metadata"
+controlled_access = false
+synthetic = false
+genome_build = "GRCh38"
+primary_application = "External published PRS performance auditing and overlap classification"
+source_url = "https://www.pgscatalog.org/rest/performance/all"
+license = "EBI Open Access / CC BY 4.0"
+
+[[datasets]]
+id = "D10"
+code = "GWAS_CATALOG_HARMONISATION"
+name = "Public GWAS Catalog Harmonisation Metadata"
+access_tier = "public_metadata"
+controlled_access = false
+synthetic = false
+genome_build = "GRCh38"
+primary_application = "Allele alignment, genomic build harmonisation, and governance verification"
+source_url = "https://www.ebi.ac.uk/gwas/docs/methods/summary-statistics/"
+license = "EBI Open Access"

@@ -1,0 +1,72 @@
+# ENTER-VALIDATE Cohort & Population Panel Registry
+[registry]
+programme = "ENTER-VALIDATE"
+version = "0.1.0"
+no_hardcoded_ancestry_hierarchy = true
+
+[[superpopulations]]
+code = "AFR"
+dataset = "D01"
+description = "1000 Genomes African superpopulation panel"
+approx_n_phase3 = 661
+
+[[superpopulations]]
+code = "AMR"
+dataset = "D01"
+description = "1000 Genomes Ad Mixed American superpopulation panel"
+approx_n_phase3 = 347
+
+[[superpopulations]]
+code = "EAS"
+dataset = "D01"
+description = "1000 Genomes East Asian superpopulation panel"
+approx_n_phase3 = 504
+
+[[superpopulations]]
+code = "EUR"
+dataset = "D01"
+description = "1000 Genomes European superpopulation panel"
+approx_n_phase3 = 503
+
+[[superpopulations]]
+code = "SAS"
+dataset = "D01"
+description = "1000 Genomes South Asian superpopulation panel"
+approx_n_phase3 = 489
+
+[[cohorts]]
+id = "QTS000013"
+name = "GEUVADIS LCL"
+dataset = "D03"
+donors = 445
+tissue = "LCL"
+overlaps_with = ["1000G_PHASE3", "1000G_30X"]
+
+[[cohorts]]
+id = "BLUEPRINT"
+name = "BLUEPRINT Immune Cell eQTL"
+dataset = "D04"
+tissue = "monocytes_neutrophils_t_cells"
+overlaps_with = []
+
+[[cohorts]]
+id = "GENCORD"
+name = "GENCORD LCL/T-cell/Fibroblast eQTL"
+dataset = "D04"
+tissue = "LCL_t_cells_fibroblast"
+overlaps_with = []
+
+[[cohorts]]
+id = "GTEX_V8_WHOLE_BLOOD"
+name = "GTEx v8 Whole Blood Summary Statistics"
+dataset = "D06"
+tissue = "Whole_Blood"
+overlaps_with = ["GTEX_V8_MULTI_TISSUE"]
+
+[[cohorts]]
+id = "PGS005000_REF"
+name = "PGS005000 Reference Height Score"
+dataset = "D08"
+trait = "Height"
+variant_count = 1286612
+overlaps_with = []

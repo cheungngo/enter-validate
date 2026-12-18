@@ -1,0 +1,113 @@
+# ENTER-VALIDATE Pinned Benchmark Comparator Registry (Section 26)
+[registry]
+programme = "ENTER-VALIDATE"
+version = "0.1.0"
+reference_is_causal_ground_truth = false
+
+[[comparators]]
+id = "COMP-SVD"
+component = "ENTER-FMAP / SHIELD-R5 / ENTER-PRS"
+name = "Independent NumPy/SciPy SVD & Rank-Revealing QR"
+kind = "mathematical_reference"
+pinned_version = "numpy/scipy-local"
+license = "BSD-3-Clause"
+implemented_in_repo = true
+
+[[comparators]]
+id = "COMP-EIG"
+component = "SHIELD-R5 Spectral-Cert"
+name = "Independent Symmetric Eigendecomposition & Inertia"
+kind = "mathematical_reference"
+pinned_version = "numpy/scipy-local"
+license = "BSD-3-Clause"
+implemented_in_repo = true
+
+[[comparators]]
+id = "COMP-SUSIE"
+component = "ENTER-FMAP"
+name = "SuSiE / SuSiE-RSS"
+kind = "statistical_package"
+pinned_version = "susieR-0.12.35"
+license = "BSD-3-Clause"
+implemented_in_repo = false
+
+[[comparators]]
+id = "COMP-FINEMAP"
+component = "Fine-mapping comparison"
+name = "FINEMAP"
+kind = "statistical_package"
+pinned_version = "FINEMAP-1.4.2"
+license = "Academic/Permitted"
+implemented_in_repo = false
+
+[[comparators]]
+id = "COMP-LAVA"
+component = "SHIELD-R1 Spectator-LAVA"
+name = "LAVA Local Genetic Correlation"
+kind = "statistical_package"
+pinned_version = "LAVA-0.1.0"
+license = "MIT"
+implemented_in_repo = false
+
+[[comparators]]
+id = "COMP-SLALOM"
+component = "SHIELD-R4 EdgeGate-SLALOM"
+name = "SLALOM Fine-Mapping Outlier Diagnostic"
+kind = "statistical_package"
+pinned_version = "slalom-reference"
+license = "MIT"
+implemented_in_repo = false
+
+[[comparators]]
+id = "COMP-COLOC"
+component = "ENTER-COLOC integration"
+name = "coloc / coloc.susie"
+kind = "statistical_package"
+pinned_version = "coloc-5.2.3"
+license = "GPL-3"
+implemented_in_repo = false
+
+[[comparators]]
+id = "COMP-TWAS"
+component = "ENTER-TWAS integration"
+name = "Established TWAS Reference (FUSION / S-PrediXcan)"
+kind = "statistical_package"
+pinned_version = "reference-pinned"
+license = "MIT/GPL"
+implemented_in_repo = false
+
+[[comparators]]
+id = "COMP-MR-IV"
+component = "ENTER-MR integration"
+name = "Independent IVW / Weighted Median / MR-Egger Reference"
+kind = "mathematical_reference"
+pinned_version = "scipy-local"
+license = "BSD-3-Clause"
+implemented_in_repo = true
+
+[[comparators]]
+id = "COMP-PRS-WEIGHTED"
+component = "ENTER-PRS score construction"
+name = "Independent Linear Weighted-Score Reference"
+kind = "mathematical_reference"
+pinned_version = "numpy-local"
+license = "BSD-3-Clause"
+implemented_in_repo = true
+
+[[comparators]]
+id = "COMP-EXHAUSTIVE-DISC"
+component = "ENTER-DISCRIMINATE"
+name = "Exhaustive Enumeration for Tractable Empirical Instances"
+kind = "mathematical_reference"
+pinned_version = "python-stdlib"
+license = "MIT"
+implemented_in_repo = true
+
+[[comparators]]
+id = "COMP-CERT-RULES"
+component = "ENTER-Cert"
+name = "Deterministic Mathematical Rules & Dual-Reviewer Adjudication"
+kind = "adjudication_reference"
+pinned_version = "enter-validate-0.1.0"
+license = "MIT"
+implemented_in_repo = true

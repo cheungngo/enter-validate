@@ -1,0 +1,47 @@
+# ENTER-VALIDATE Empirical Dataset & Cohort Dependence Registry (EV-302, EV-403)
+[registry]
+programme = "ENTER-VALIDATE"
+version = "0.1.0"
+missing_edge_semantics = "UNKNOWN_DEPENDENCE"
+
+[[edges]]
+source = "1000G_30X"
+target = "1000G_PHASE3"
+relation = "SHARES_PARTICIPANTS"
+dependence_status = "TECHNICAL_REMEASUREMENT"
+notes = "2,504 Phase 3 individuals are re-sequenced at 30x within the 3,202 high-coverage release."
+
+[[edges]]
+source = "GEUVADIS"
+target = "1000G_PHASE3"
+relation = "SHARES_PARTICIPANTS"
+dependence_status = "KNOWN_OVERLAP"
+notes = "GEUVADIS 445 LCL donors are drawn from 1000 Genomes Phase 3."
+
+[[edges]]
+source = "GEUVADIS"
+target = "1000G_30X"
+relation = "SHARES_PARTICIPANTS"
+dependence_status = "KNOWN_OVERLAP"
+notes = "GEUVADIS donors overlap 1000G 30x genotypes; exclude overlapping donors for external LD arms."
+
+[[edges]]
+source = "EQTL_CATALOGUE_FINEMAP"
+target = "EQTL_CATALOGUE_R8"
+relation = "DERIVED_FROM"
+dependence_status = "SAME_SOURCE_DATASET"
+notes = "Fine-mapping credible sets are derived from eQTL Catalogue Release 8 summary statistics."
+
+[[edges]]
+source = "GTEX_V8_WHOLE_BLOOD"
+target = "GTEX_V8_MULTI_TISSUE"
+relation = "SHARES_PARTICIPANTS"
+dependence_status = "CORRELATED_DONOR_TISSUES"
+notes = "Multiple GTEx tissues share overlapping post-mortem donors."
+
+[[edges]]
+source = "PGS_CATALOG_EVALUATIONS"
+target = "PGS_CATALOG_SCORES"
+relation = "REUSES_SUMMARY_STATISTICS"
+dependence_status = "AUDIT_REQUIRED"
+notes = "Must audit discovery-vs-evaluation cohort overlap per PGS score before claiming transportability."
