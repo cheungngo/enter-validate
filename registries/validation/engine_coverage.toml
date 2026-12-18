@@ -1,0 +1,70 @@
+# Full ENTER-Genomics 7 Core Engines + Experimental Packages Coverage Matrix (Section 8)
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+blanket_engine_pass_prohibited = true
+
+[[engines]]
+id = "ENG-CORE"
+name = "ENTER-Core"
+core_engine = true
+active_studies = ["EV-103", "EV-105", "EV-303", "EV-304", "EV-404"]
+planned_studies = ["EV-501"]
+
+[[engines]]
+id = "ENG-LDSC"
+name = "ENTER-LDSC"
+core_engine = true
+active_studies = ["EV-301", "EV-401", "EV-402"]
+planned_studies = ["EV-502", "EV-503", "EV-504"]
+
+[[engines]]
+id = "ENG-MAGMA"
+name = "ENTER-MAGMA"
+core_engine = true
+active_studies = ["EV-302", "EV-401", "EV-402"]
+planned_studies = ["EV-505", "EV-506"]
+
+[[engines]]
+id = "ENG-TWAS"
+name = "ENTER-TWAS"
+core_engine = true
+active_studies = ["EV-105", "EV-106", "EV-401", "EV-402"]
+planned_studies = ["EV-507"]
+
+[[engines]]
+id = "ENG-COLOC"
+name = "ENTER-COLOC"
+core_engine = true
+active_studies = ["EV-106", "EV-108", "EV-401", "EV-402"]
+planned_studies = ["EV-508"]
+
+[[engines]]
+id = "ENG-MR"
+name = "ENTER-MR"
+core_engine = true
+active_studies = ["EV-401", "EV-402", "EV-403"]
+planned_studies = ["EV-509"]
+
+[[engines]]
+id = "ENG-CGR"
+name = "CGR-Enter"
+core_engine = true
+active_studies = ["EV-107", "EV-302", "EV-401", "EV-402", "EV-403", "EV-404"]
+planned_studies = ["EV-510"]
+
+[[engines]]
+id = "ENG-FMAP"
+name = "ENTER-FMAP"
+core_engine = false
+experimental = true
+active_studies = ["EV-101", "EV-102", "EV-103", "EV-104", "EV-105", "EV-106", "EV-107", "EV-108"]
+planned_studies = []
+
+[[engines]]
+id = "ENG-PRS"
+name = "ENTER-PRS"
+core_engine = false
+experimental = true
+active_studies = ["EV-201", "EV-202", "EV-203", "EV-204"]
+planned_studies = []

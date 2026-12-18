@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-VALIDATE Study Manifest v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "study",
+    "data",
+    "analysis",
+    "governance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "study": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "mode"
+      ]
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "genome_build"
+      ]
+    },
+    "analysis": {
+      "type": "object"
+    },
+    "governance": {
+      "type": "object",
+      "properties": {
+        "experimental_promotion": {
+          "const": false
+        }
+      }
+    }
+  }
+}

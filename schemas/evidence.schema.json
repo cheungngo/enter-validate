@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-VALIDATE Evidence Record v2.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "evidence_id",
+    "study_id",
+    "run_id",
+    "capability_id",
+    "claim_id",
+    "evidence_type",
+    "target_commit",
+    "validator_commit",
+    "protocol_hash",
+    "threshold_hash",
+    "dataset_hashes",
+    "comparator_identity",
+    "environment_hash",
+    "artifact_path",
+    "artifact_hash",
+    "created_at",
+    "dependency_ids",
+    "verification_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    }
+  }
+}

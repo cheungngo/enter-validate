@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enter-validate"
-version = "0.1.0"
-description = "Public-data falsification-first empirical validation programme (EV-101..EV-404) for ENTER-Genomics"
+version = "2.0.0"
+description = "ENTER-VALIDATE 2.0 — Independent, evidence-driven public-data empirical validation platform for ENTER-Genomics"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
@@ -18,6 +18,9 @@ dependencies = [
 dev = [
     "pytest>=7.4",
 ]
+
+[project.scripts]
+enter-validate = "enter_validate.cli.main:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

@@ -1,0 +1,13 @@
+{
+  "amendments": [],
+  "capability_digest": "40394ae49888466a5518def5bb4ab9c415dfd50c0907fcbde0ae661be77bdaf3",
+  "comparator_digest": "ac1642c3ffe577f55b84cea02bc9cb6afc018c7d2cdbff636b13eb1145545ccd",
+  "dataset_digest": "01f4203fd349f6f646b462282900325cd3834dba5effdef290cd825831d7dfa5",
+  "endpoint_digest": "6cb8942c84371799946d05a17426ecc0ab7094ab68856620505bbd39f4f3e52d",
+  "frozen_at_utc": "2026-12-18T06:47:11.297505+00:00",
+  "protocol_digest": "977e8216ada1a810b9b4c5f067d51fb52f789ea93db073be7486d7388fdbff26",
+  "protocol_version": "2.0.0",
+  "status": "FROZEN",
+  "test_results_inspected": false,
+  "threshold_digest": "1691e9b25ce34777534bc07a372b5ba8932a0a712213d0add6b6cd8850c02527"
+}

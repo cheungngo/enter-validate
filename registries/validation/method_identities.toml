@@ -1,0 +1,43 @@
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+
+[[methods]]
+id = "enter_fmap.assess_matrix_representation"
+status = "IMPLEMENTED"
+experimental = true
+
+[[methods]]
+id = "enter_fmap.partition_exact_equivalence"
+status = "IMPLEMENTED"
+experimental = true
+
+[[methods]]
+id = "enter_prs.assess_stacking_geometry"
+status = "IMPLEMENTED"
+experimental = true
+
+[[methods]]
+id = "enter_prs.bounded_loss_tv_bound"
+status = "IMPLEMENTED"
+experimental = true
+
+[[methods]]
+id = "enter_fmap.fibre_susie"
+status = "QUARANTINED_UNIMPLEMENTED"
+experimental = true
+
+[[methods]]
+id = "enter_fmap.quarantine_susie"
+status = "QUARANTINED_UNIMPLEMENTED"
+experimental = true
+
+[[methods]]
+id = "enter_fmap.heralded_ctwas"
+status = "QUARANTINED_UNIMPLEMENTED"
+experimental = true
+
+[[methods]]
+id = "enter_prs.pullback_xpass"
+status = "QUARANTINED_UNIMPLEMENTED"
+experimental = true

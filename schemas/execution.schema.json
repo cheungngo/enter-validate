@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-VALIDATE Execution Witness v2.0",
+  "type": "object",
+  "required": [
+    "witness_id",
+    "study_id",
+    "run_id",
+    "profile",
+    "command_or_callable",
+    "target_version",
+    "target_commit",
+    "validator_version",
+    "validator_commit",
+    "environment_hash",
+    "started_at",
+    "completed_at",
+    "succeeded",
+    "exit_code"
+  ]
+}

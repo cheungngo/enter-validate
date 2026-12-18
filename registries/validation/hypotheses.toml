@@ -1,0 +1,5 @@
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+central_question = "Can ENTER-Genomics reliably distinguish scientifically identifiable conclusions from computationally plausible but unsupported conclusions under realistic genomic data conditions?"
+meta_validation_question = "Can ENTER-VALIDATE itself detect incorrect scientific behavior?"

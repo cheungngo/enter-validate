@@ -1,0 +1,14 @@
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+
+[minimum_comparator_maturity]
+reference_profile = "C3"
+empirical_profile = "C4"
+reproduction_profile = "C5"
+
+[minimum_governance_class]
+validator_self_test = "G0"
+target_component = "G1"
+target_integration = "G2"
+end_to_end_target = "G3"

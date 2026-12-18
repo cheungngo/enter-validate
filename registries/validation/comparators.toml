@@ -1,113 +1,149 @@
-# ENTER-VALIDATE Pinned Benchmark Comparator Registry (Section 26)
+# ENTER-VALIDATE 2.0 Pinned Benchmark Comparator Registry (Section 6)
 [registry]
 programme = "ENTER-VALIDATE"
-version = "0.1.0"
+version = "2.0.0"
 reference_is_causal_ground_truth = false
 
 [[comparators]]
 id = "COMP-SVD"
 component = "ENTER-FMAP / SHIELD-R5 / ENTER-PRS"
 name = "Independent NumPy/SciPy SVD & Rank-Revealing QR"
-kind = "mathematical_reference"
-pinned_version = "numpy/scipy-local"
+reference_type = "analytical_mathematical_reference"
+maturity_level = "C3"
+pinned_version = "python-3.11.2+numpy-2.1.3+scipy-1.15.2"
 license = "BSD-3-Clause"
 implemented_in_repo = true
+assumptions = "Finite double-precision 2D real matrices with explicit rank tolerance"
+limitations = "Numerical rank near tolerance boundaries is sensitive to floating-point rounding"
 
 [[comparators]]
 id = "COMP-EIG"
 component = "SHIELD-R5 Spectral-Cert"
 name = "Independent Symmetric Eigendecomposition & Inertia"
-kind = "mathematical_reference"
-pinned_version = "numpy/scipy-local"
+reference_type = "analytical_mathematical_reference"
+maturity_level = "C3"
+pinned_version = "python-3.11.2+numpy-2.1.3+scipy-1.15.2"
 license = "BSD-3-Clause"
 implemented_in_repo = true
+assumptions = "Symmetric real matrices within declared sym_tol"
+limitations = "Requires explicit symmetry check prior to eigvalsh"
 
 [[comparators]]
 id = "COMP-SUSIE"
 component = "ENTER-FMAP"
 name = "SuSiE / SuSiE-RSS"
-kind = "statistical_package"
+reference_type = "established_external_software"
+maturity_level = "C1"
 pinned_version = "susieR-0.12.35"
 license = "BSD-3-Clause"
 implemented_in_repo = false
+assumptions = "Sum-of-single-effects sparse linear model with in-sample or matched LD"
+limitations = "Published SuSiE credible sets are reference outputs, not causal ground truth"
 
 [[comparators]]
 id = "COMP-FINEMAP"
 component = "Fine-mapping comparison"
 name = "FINEMAP"
-kind = "statistical_package"
+reference_type = "established_external_software"
+maturity_level = "C1"
 pinned_version = "FINEMAP-1.4.2"
 license = "Academic/Permitted"
 implemented_in_repo = false
+assumptions = "Shotgun stochastic search Bayesian fine-mapping"
+limitations = "External binary required; sensitive to LD reference mismatch"
 
 [[comparators]]
 id = "COMP-LAVA"
 component = "SHIELD-R1 Spectator-LAVA"
 name = "LAVA Local Genetic Correlation"
-kind = "statistical_package"
+reference_type = "established_external_software"
+maturity_level = "C1"
 pinned_version = "LAVA-0.1.0"
 license = "MIT"
 implemented_in_repo = false
+assumptions = "Local multivariate regression on GWAS summary statistics and LD"
+limitations = "Unstable when local heritability denominator is weak"
 
 [[comparators]]
 id = "COMP-SLALOM"
 component = "SHIELD-R4 EdgeGate-SLALOM"
 name = "SLALOM Fine-Mapping Outlier Diagnostic"
-kind = "statistical_package"
-pinned_version = "slalom-reference"
+reference_type = "established_external_software"
+maturity_level = "C1"
+pinned_version = "slalom-1.0.0"
 license = "MIT"
 implemented_in_repo = false
+assumptions = "DENTIST-S local Z-score vs LD consistency"
+limitations = "Cannot separate true biological heterogeneity from unmeasured reference mismatch"
 
 [[comparators]]
 id = "COMP-COLOC"
 component = "ENTER-COLOC integration"
 name = "coloc / coloc.susie"
-kind = "statistical_package"
+reference_type = "established_external_software"
+maturity_level = "C1"
 pinned_version = "coloc-5.2.3"
 license = "GPL-3"
 implemented_in_repo = false
+assumptions = "Bayesian colocalization under single or SuSiE-decomposed causal variants"
+limitations = "Sensitive to prior probabilities and shared LD structure"
 
 [[comparators]]
 id = "COMP-TWAS"
 component = "ENTER-TWAS integration"
 name = "Established TWAS Reference (FUSION / S-PrediXcan)"
-kind = "statistical_package"
-pinned_version = "reference-pinned"
-license = "MIT/GPL"
+reference_type = "established_external_software"
+maturity_level = "C1"
+pinned_version = "spredixcan-0.7.5"
+license = "MIT"
 implemented_in_repo = false
+assumptions = "Linear genetically regulated expression weights"
+limitations = "Cannot distinguish mediation from pleiotropy or co-regulation"
 
 [[comparators]]
 id = "COMP-MR-IV"
 component = "ENTER-MR integration"
 name = "Independent IVW / Weighted Median / MR-Egger Reference"
-kind = "mathematical_reference"
-pinned_version = "scipy-local"
+reference_type = "independent_implementation"
+maturity_level = "C3"
+pinned_version = "python-3.11.2+scipy-1.15.2"
 license = "BSD-3-Clause"
 implemented_in_repo = true
+assumptions = "Valid instrumental variables (relevance, independence, exclusion restriction)"
+limitations = "Causal interpretation depends on untestable exclusion restriction"
 
 [[comparators]]
 id = "COMP-PRS-WEIGHTED"
 component = "ENTER-PRS score construction"
 name = "Independent Linear Weighted-Score Reference"
-kind = "mathematical_reference"
-pinned_version = "numpy-local"
+reference_type = "independent_implementation"
+maturity_level = "C3"
+pinned_version = "python-3.11.2+numpy-2.1.3"
 license = "BSD-3-Clause"
 implemented_in_repo = true
+assumptions = "Harmonised additive effect weights"
+limitations = "Evaluates score geometry only without observed clinical outcomes"
 
 [[comparators]]
 id = "COMP-EXHAUSTIVE-DISC"
 component = "ENTER-DISCRIMINATE"
 name = "Exhaustive Enumeration for Tractable Empirical Instances"
-kind = "mathematical_reference"
-pinned_version = "python-stdlib"
+reference_type = "analytical_mathematical_reference"
+maturity_level = "C3"
+pinned_version = "python-3.11.2-stdlib"
 license = "MIT"
 implemented_in_repo = true
+assumptions = "Finite tractable candidate sets"
+limitations = "Does not scale to continuous or high-dimensional intractable spaces"
 
 [[comparators]]
 id = "COMP-CERT-RULES"
 component = "ENTER-Cert"
 name = "Deterministic Mathematical Rules & Dual-Reviewer Adjudication"
-kind = "adjudication_reference"
-pinned_version = "enter-validate-0.1.0"
+reference_type = "independent_expert_adjudication"
+maturity_level = "C3"
+pinned_version = "enter-validate-2.0.0"
 license = "MIT"
 implemented_in_repo = true
+assumptions = "Explicit contractual rules and independent dual review"
+limitations = "Adjudication outside deterministic rules requires qualified external reviewers"

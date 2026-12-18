@@ -1,0 +1,16 @@
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+allow_retrospective_exclusion_of_failures = false
+
+[excluded_data_classes]
+classes = [
+    "uk_biobank_controlled_individual",
+    "all_of_us_restricted_individual",
+    "dbgap_controlled_access",
+    "finngen_restricted_individual",
+    "gtex_controlled_individual_genotypes",
+    "proprietary_commercial_reference_panels",
+    "synthetic_genotypes",
+    "simulated_phenotypes",
+]

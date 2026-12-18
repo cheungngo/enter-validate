@@ -1,0 +1,8 @@
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+retrospective_not_applicable_prohibited = true
+
+[rules]
+empirical_profiles = ["empirical", "locked", "reproduction"]
+non_empirical_profiles = ["unit", "contract", "governance", "smoke", "reference"]

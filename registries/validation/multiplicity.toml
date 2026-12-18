@@ -1,0 +1,15 @@
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+
+[families.confirmatory_identification]
+method = "holm"
+studies = ["EV-101", "EV-102", "EV-107", "EV-203", "EV-403"]
+
+[families.confirmatory_numerical]
+method = "holm"
+studies = ["EV-103", "EV-104", "EV-303", "EV-304"]
+
+[families.exploratory_genomic_scans]
+method = "benjamini_hochberg_fdr"
+studies = ["EV-105", "EV-106", "EV-108", "EV-201", "EV-204", "EV-301", "EV-401", "EV-402"]

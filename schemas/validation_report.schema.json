@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-VALIDATE Three-Report Output Schema v2.0",
+  "type": "object",
+  "required": [
+    "report_kind",
+    "programme",
+    "version",
+    "bar_increment"
+  ],
+  "properties": {
+    "report_kind": {
+      "enum": [
+        "infrastructure_readiness",
+        "scientific_validation",
+        "independent_reproduction"
+      ]
+    },
+    "bar_increment": {
+      "const": 0
+    }
+  }
+}

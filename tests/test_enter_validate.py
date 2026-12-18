@@ -328,8 +328,8 @@ def test_metrics_statistics_partitions_and_comparators(tmp_path: Path) -> None:
 
 def test_ev404_all_18_mandatory_governance_challenges_pass() -> None:
     report = run_all_governance_challenges()
-    assert report["total_challenges"] == 18
-    assert report["passed_challenges"] == 18
+    assert report["total_challenges"] == 36
+    assert report["passed_challenges"] == 36
     assert report["failed_challenges"] == 0
     assert report["all_mandatory_passed"] is True
     assert report["allow_weighted_offset"] is False
@@ -341,6 +341,6 @@ def test_programme_status_evaluator_end_to_end() -> None:
     assert status["n_studies"] == 20
     assert status["all_manifests_valid"] is True
     assert status["all_required_files_present"] is True
-    assert status["n_registries_loaded"] == 7
+    assert status["infrastructure_readiness"]["thresholds_registered_count"] == 20
     assert status["public_access_policy_passed"] is True
     assert status["ev404_governance_passed"] is True

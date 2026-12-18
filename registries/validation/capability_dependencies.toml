@@ -1,0 +1,19 @@
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+
+[[dependencies]]
+capability_id = "FMAP-EQUIV"
+depends_on = ["FMAP-NUMERICS"]
+
+[[dependencies]]
+capability_id = "FMAP-CERT"
+depends_on = ["FMAP-NUMERICS", "FMAP-MISSING", "EVIDENCE-INTEGRITY"]
+
+[[dependencies]]
+capability_id = "PRS-STACKING"
+depends_on = ["FMAP-NUMERICS"]
+
+[[dependencies]]
+capability_id = "VERIFY-LINEAGE"
+depends_on = ["EVIDENCE-INTEGRITY"]

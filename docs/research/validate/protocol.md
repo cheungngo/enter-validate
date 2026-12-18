@@ -25,3 +25,7 @@ Outcomes across V1–V5 are reported separately and never collapsed into a singl
 ## Programme validation gates
 
 Supplementing Platform Gates A–P, ENTER-VALIDATE defines 16 validation gates (`VAL-01` through `VAL-16`) with eight explicit states (`NOT_STARTED`, `BLOCKED_DATA`, `BLOCKED_CAPABILITY`, `EXECUTED`, `PASSED`, `FAILED`, `INDETERMINATE`, `NOT_APPLICABLE`). A blocked capability or missing dataset is never reported as `PASSED`.
+
+## ENTER-VALIDATE 2.0 Upgrades
+
+See `architecture_v2.md`, `meta_validation.md`, and `cli_reference.md` for the evidence-driven gate evaluator, 10-state outcome machine, 36 EV-404 governance challenges (`G0`–`G4`), 20/20 preregistered thresholds, and `EV-700` meta-validation suite.

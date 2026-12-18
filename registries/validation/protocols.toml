@@ -1,0 +1,18 @@
+[registry]
+programme = "ENTER-VALIDATE"
+version = "2.0.0"
+active_studies = 20
+planned_expansion_studies = 26
+total_programme_studies = 46
+
+[waves]
+wave_1 = ["EV-103", "EV-105", "EV-404"]
+wave_2 = ["EV-101", "EV-107", "EV-203", "EV-302"]
+wave_3 = ["EV-102", "EV-104", "EV-106", "EV-202", "EV-304"]
+wave_4 = ["EV-108", "EV-201", "EV-204", "EV-301", "EV-303"]
+wave_5 = ["EV-401", "EV-402", "EV-403"]
+
+[roadmap_series]
+EV_500_core_engines = ["EV-501", "EV-502", "EV-503", "EV-504", "EV-505", "EV-506", "EV-507", "EV-508", "EV-509", "EV-510"]
+EV_600_platform_wide = ["EV-601", "EV-602", "EV-603", "EV-604", "EV-605", "EV-606", "EV-607", "EV-608"]
+EV_700_meta_validation = ["EV-701", "EV-702", "EV-703", "EV-704", "EV-705", "EV-706", "EV-707", "EV-708"]

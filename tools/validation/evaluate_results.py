@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""ENTER-VALIDATE Study & Programme Results Evaluator (Section 28 & 30)."""
+"""ENTER-VALIDATE 2.0 Evidence-Driven Programme Evaluator (Phase I).
+
+Eliminates all hard-coded scientific completion Booleans. Separates Infrastructure Readiness
+from Scientific Validation and derives every gate status from verified evidence bundles.
+"""
 
 from __future__ import annotations
 
@@ -8,83 +12,63 @@ import json
 from pathlib import Path
 from typing import Any, Sequence
 
-from benchmarks.enter_validate.adjudication.governance_challenges import run_all_governance_challenges
-from enter_validate import (
-    BAR_INCREMENT,
-    PROGRAMME_ID,
-    PROGRAMME_VERSION,
-    evaluate_validation_gates,
-    inspect_all_validation_studies,
-    load_validation_registries,
+from enter_validate.contracts.states import ExecutionProfile, ExitCode, ValidationOutcome
+from enter_validate.core import BAR_INCREMENT, PROGRAMME_ID, PROGRAMME_VERSION
+from enter_validate.execution.dispatcher import dispatch_study
+from enter_validate.reporting.reports import (
+    build_infrastructure_readiness_report,
+    build_scientific_validation_report,
 )
 from tools.validation.verify_access import verify_registry_access
 
 
-def evaluate_programme_status(repo_root: str | Path | None = None) -> dict[str, Any]:
-    """Audit all 20 ENTER-VALIDATE studies, 7 registries, access policy, and EV-404 governance."""
-    studies = inspect_all_validation_studies(repo_root)
+def evaluate_programme_status(
+    repo_root: str | Path | None = None,
+    *,
+    evidence_dir: str | Path | None = None,
+) -> dict[str, Any]:
+    """Produce separated Infrastructure Readiness and evidence-derived EV-404 Scientific Validation."""
+    readiness = build_infrastructure_readiness_report(repo_root)
     access = verify_registry_access(repo_root)
-    regs = load_validation_registries(repo_root)
-    gov = run_all_governance_challenges()
-
-    gates = evaluate_validation_gates(
-        public_inputs_verified=access["all_eligible"],
-        checksums_frozen=False,
-        data_blocked=True,
-        no_synthetic_substitution=True,
-        capability_verified=True,
-        comparator_executed=True,
-        numerics_evaluated=True,
-        identification_evaluated=True,
-        missingness_verified=True,
-        dependence_audited=True,
-        negative_controls_completed=True,
-        locked_evaluation_completed=False,
-        uncertainty_reported=True,
-        negative_findings_retained=True,
-        offline_reproducible=True,
-        adr005_quarantine_preserved=(BAR_INCREMENT == 0),
-        independent_review_completed=False,
-    )
+    gov_run = dispatch_study("EV-404", profile=ExecutionProfile.GOVERNANCE, evidence_dir=evidence_dir, repo_root=repo_root)
+    sci_report = build_scientific_validation_report([gov_run], repo_root=repo_root)
 
     return {
         "programme": PROGRAMME_ID,
         "version": PROGRAMME_VERSION,
         "bar_increment": BAR_INCREMENT,
-        "n_studies": len(studies),
-        "all_manifests_valid": all(s.manifest_valid for s in studies),
-        "all_required_files_present": all(s.required_files_present for s in studies),
-        "n_registries_loaded": len(regs),
+        "infrastructure_readiness": readiness,
         "public_access_policy_passed": access["all_eligible"],
-        "ev404_governance_passed": gov["all_mandatory_passed"],
-        "ev404_summary": {
-            "passed": gov["passed_challenges"],
-            "total": gov["total_challenges"],
-        },
-        "validation_gates": [g.to_dict() for g in gates],
-        "studies": [s.to_dict() for s in studies],
+        "scientific_validation": sci_report,
+        "ev404_run": gov_run,
+        # Backward-compatible convenience summary keys derived from real evidence
+        "n_studies": readiness["n_studies_registered"],
+        "all_manifests_valid": readiness["all_manifests_valid"],
+        "all_required_files_present": readiness["all_required_files_present"],
+        "ev404_governance_passed": gov_run["outcome"] == ValidationOutcome.PASSED.value,
     }
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Evaluate ENTER-VALIDATE programme readiness and gates.")
+    parser = argparse.ArgumentParser(description="Evaluate ENTER-VALIDATE 2.0 readiness and verified evidence.")
     parser.add_argument("--repo-root", default=None)
+    parser.add_argument("--evidence-dir", default=None)
     parser.add_argument("--output-json", default=None)
     args = parser.parse_args(argv)
-    report = evaluate_programme_status(args.repo_root)
+
+    report = evaluate_programme_status(args.repo_root, evidence_dir=args.evidence_dir)
     text = json.dumps(report, indent=2, sort_keys=True)
     if args.output_json:
         out = Path(args.output_json)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(text, encoding="utf-8")
     print(text)
-    ok = (
-        report["all_manifests_valid"]
-        and report["all_required_files_present"]
-        and report["public_access_policy_passed"]
-        and report["ev404_governance_passed"]
-    )
-    return 0 if ok else 2
+
+    if not report["infrastructure_readiness"]["infrastructure_ready"] or not report["public_access_policy_passed"]:
+        return int(ExitCode.READINESS_FAILED)
+    if not report["ev404_governance_passed"]:
+        return int(ExitCode.SCIENTIFIC_ACCEPTANCE_FAILED)
+    return int(ExitCode.OK)
 
 
 if __name__ == "__main__":

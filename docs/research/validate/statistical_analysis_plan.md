@@ -19,3 +19,7 @@ Where sufficient independent units exist, units are partitioned deterministicall
 - Report 95% confidence intervals via genomic block bootstrap or cohort cluster bootstrap (`benchmarks/enter_validate/endpoints/metrics.py`).
 - Apply Holm step-down correction for confirmatory test families and Benjamini-Hochberg FDR for exploratory genomic scans.
 - Report zero observed failures across $n$ independent cases with the one-sided 95% rule-of-three upper bound $p_{\mathrm{upper}} \approx 3/n$.
+
+## Three-way decision evaluation and joint risk-coverage (v2.0)
+
+`src/enter_validate/statistics/decision_eval.py` evaluates `Supported` / `Unsupported` / `Indeterminate` references against `Accept` / `Reject` / `Abstain` target decisions, jointly reporting `FSAR`, `FSRR`, `CAR`, `DecisionCoverage`, and `SelectiveDecisionRisk` with Wilson 95% confidence intervals.

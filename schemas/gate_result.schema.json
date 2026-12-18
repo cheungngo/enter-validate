@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-VALIDATE Validation Gate Result v2.0",
+  "type": "object",
+  "required": [
+    "gate_id",
+    "status",
+    "requirement",
+    "detail",
+    "evidence_ids"
+  ]
+}

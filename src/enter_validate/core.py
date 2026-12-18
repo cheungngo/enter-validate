@@ -22,7 +22,7 @@ from typing import Any, Mapping, Sequence
 
 BAR_INCREMENT: int = 0
 PROGRAMME_ID: str = "ENTER-VALIDATE"
-PROGRAMME_VERSION: str = "0.1.0"
+PROGRAMME_VERSION: str = "2.0.0"
 
 
 class ValidationDimension(str, Enum):
