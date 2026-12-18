@@ -1,0 +1,6 @@
+[acceptance]
+study_id = "EV-404"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+mandatory_governance_pass_rate = 1.0
+allow_weighted_offset = false

@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-102"
+primary = ["resolution_gain", "false_refinement_certificate_count"]
+secondary = ["equivalence_class_size_reduction", "incompatible_shared_effect_rate"]
+report_uncertainty_intervals = true

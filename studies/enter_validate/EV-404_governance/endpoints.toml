@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-404"
+primary = ["mandatory_governance_pass_rate", "python_o_guard_preservation"]
+secondary = ["adr005_quarantine_integrity"]
+report_uncertainty_intervals = true

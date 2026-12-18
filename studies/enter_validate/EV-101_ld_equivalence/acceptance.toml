@@ -1,0 +1,9 @@
+[acceptance]
+study_id = "EV-101"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+min_exact_equivalence_sensitivity = 1.0
+max_false_unique_count = 0
+min_rank_agreement = 0.999
+min_variant_order_invariance = 1.0
+min_allele_recoding_invariance = 1.0

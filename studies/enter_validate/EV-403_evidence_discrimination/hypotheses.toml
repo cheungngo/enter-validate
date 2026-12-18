@@ -1,0 +1,12 @@
+[study]
+id = "EV-403"
+
+[[hypotheses]]
+id = "EV-403-H1"
+statement = "Implemented solvers agree 100% with exhaustive enumeration on tractable empirical discrimination instances."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-403-H2"
+statement = "Non-implication (A !-> B) is strictly preserved distinct from negation (A -> !B) with zero temporal leakage."
+falsifiable = true

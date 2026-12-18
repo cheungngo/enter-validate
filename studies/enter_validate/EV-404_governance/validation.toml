@@ -1,0 +1,51 @@
+[study]
+id = "EV-404"
+name = "Scientific Governance Challenge"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 1
+manuscript = "M5"
+seed = 103404
+
+[scope]
+package = "enter-genomics"
+research_programme = "VERIFY / LINEAGE / SHIELD-Governance / Gates A-P / ADR-005"
+validation_type = "governance_challenge"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["GWAS_CATALOG_HARMONISATION", "1000G_PHASE3", "EQTL_CATALOGUE_R8"]
+secondary = ["PGS_CATALOG_EVALUATIONS"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 18
+partition_unit = "adjudicated_challenge_case"
+
+[endpoints]
+primary = ["mandatory_governance_pass_rate", "python_o_guard_preservation"]
+secondary = ["adr005_quarantine_integrity"]
+
+[acceptance]
+mandatory_governance_pass_rate = 1.0
+allow_weighted_offset = false
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

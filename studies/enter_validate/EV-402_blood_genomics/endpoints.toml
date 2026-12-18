@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-402"
+primary = ["locked_domain_claim_retention", "cross_trait_evidence_inflation"]
+secondary = ["gene_prioritisation_stability", "context_specific_missingness_rate"]
+report_uncertainty_intervals = true

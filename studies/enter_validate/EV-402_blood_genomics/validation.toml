@@ -1,0 +1,51 @@
+[study]
+id = "EV-402"
+name = "Public Hematological Genomics Benchmark"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P1"
+phase = 4
+manuscript = "M6"
+seed = 103402
+
+[scope]
+package = "enter-genomics"
+research_programme = "All engines"
+validation_type = "locked_external_end_to_end"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["GWAS_CATALOG_SUMSTATS", "EQTL_CATALOGUE_R8", "GEUVADIS", "1000G_PHASE3"]
+secondary = ["GTEX_V8_PUBLIC_SUMSTATS", "PGS_CATALOG_SCORES"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 8
+partition_unit = "independent_study_or_cohort_lineage"
+
+[endpoints]
+primary = ["locked_domain_claim_retention", "cross_trait_evidence_inflation"]
+secondary = ["gene_prioritisation_stability", "context_specific_missingness_rate"]
+
+[acceptance]
+require_frozen_software_before_inspection = true
+max_quarantined_experimental_leakage = 0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

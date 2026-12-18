@@ -1,0 +1,12 @@
+[study]
+id = "EV-402"
+
+[[hypotheses]]
+id = "EV-402-H1"
+statement = "Frozen thresholds from EV-401 transfer to 8 hematological traits across blood and immune eQTL contexts (BLUEPRINT, GENCORD, GEUVADIS)."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-402-H2"
+statement = "Cross-trait and cell-type evidence dependence is accounted for without overcounting."
+falsifiable = true

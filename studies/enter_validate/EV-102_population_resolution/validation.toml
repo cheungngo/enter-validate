@@ -1,0 +1,51 @@
+[study]
+id = "EV-102"
+name = "Cross-Population Resolution and Identification Refinement"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 1
+manuscript = "M1"
+seed = 103102
+
+[scope]
+package = "enter-fmap"
+research_programme = "FMAP-R1 / ENTER-DISCRIMINATE"
+validation_type = "diagnostic"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["1000G_PHASE3"]
+secondary = ["1000G_30X"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 3600
+partition_unit = "genomic_block"
+
+[endpoints]
+primary = ["resolution_gain", "false_refinement_certificate_count"]
+secondary = ["equivalence_class_size_reduction", "incompatible_shared_effect_rate"]
+
+[acceptance]
+max_false_refinement_certificates = 0
+require_shared_effect_disclosure = true
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

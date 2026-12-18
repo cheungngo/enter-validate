@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-403"
+primary = ["deterministic_solver_agreement", "temporal_leakage_count", "unsupported_implication_count"]
+secondary = ["scalar_concealment_violations", "hidden_dependence_violations"]
+report_uncertainty_intervals = true

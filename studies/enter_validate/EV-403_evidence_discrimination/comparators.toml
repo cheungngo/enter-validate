@@ -1,0 +1,4 @@
+[comparators]
+study_id = "EV-403"
+pinned_ids = ["COMP-EXHAUSTIVE-DISC"]
+reference_is_causal_ground_truth = false

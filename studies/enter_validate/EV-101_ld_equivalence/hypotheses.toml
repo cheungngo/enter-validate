@@ -1,0 +1,22 @@
+[study]
+id = "EV-101"
+
+[[hypotheses]]
+id = "EV-101-H1"
+statement = "Real LD matrices contain substantial observational ambiguity."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-101-H2"
+statement = "High posterior inclusion probability does not necessarily imply unique statistical identification."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-101-H3"
+statement = "ENTER-FMAP can distinguish exact equivalence from approximate similarity."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-101-H4"
+statement = "Identification-aware summaries are more scientifically defensible than unconditional single-variant rankings."
+falsifiable = true

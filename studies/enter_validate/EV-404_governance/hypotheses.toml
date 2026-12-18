@@ -1,0 +1,12 @@
+[study]
+id = "EV-404"
+
+[[hypotheses]]
+id = "EV-404-H1"
+statement = "All 18 mandatory governance challenges (GOV-001 through GOV-018) pass under both standard Python and python -O."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-404-H2"
+statement = "Zero weighted offset is permitted for any failed governance invariant."
+falsifiable = true

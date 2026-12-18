@@ -1,0 +1,7 @@
+[acceptance]
+study_id = "EV-403"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+min_deterministic_solver_agreement = 1.0
+max_temporal_leakage_count = 0
+max_unsupported_implication_count = 0

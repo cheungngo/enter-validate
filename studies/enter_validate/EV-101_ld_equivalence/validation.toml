@@ -1,0 +1,54 @@
+[study]
+id = "EV-101"
+name = "Real-LD Observational Equivalence"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 1
+manuscript = "M1"
+seed = 103101
+
+[scope]
+package = "enter-fmap"
+research_programme = "FMAP-R1"
+validation_type = "diagnostic"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["1000G_PHASE3", "1000G_30X"]
+secondary = ["GEUVADIS", "EQTL_CATALOGUE_R8"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 3600
+partition_unit = "genomic_block"
+
+[endpoints]
+primary = ["false_unique_rate", "exact_equivalence_sensitivity"]
+secondary = ["null_space_dimension", "effective_rank", "indistinguishable_group_count", "abstention_rate"]
+
+[acceptance]
+min_exact_equivalence_sensitivity = 1.0
+max_false_unique_count = 0
+min_rank_agreement = 0.999
+min_variant_order_invariance = 1.0
+min_allele_recoding_invariance = 1.0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

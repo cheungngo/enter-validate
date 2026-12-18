@@ -1,0 +1,4 @@
+[comparators]
+study_id = "EV-404"
+pinned_ids = ["COMP-CERT-RULES"]
+reference_is_causal_ground_truth = false

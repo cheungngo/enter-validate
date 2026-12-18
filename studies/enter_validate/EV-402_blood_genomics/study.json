@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-402",
+    "title": "Public Hematological Genomics Benchmark",
+    "mode": "empirical",
+    "seed": 103402
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "gwas_catalog_sumstats": {
+        "source": "public_open_access",
+        "dataset_id": "GWAS_CATALOG_SUMSTATS"
+      },
+      "eqtl_catalogue_r8": {
+        "source": "public_open_access",
+        "dataset_id": "EQTL_CATALOGUE_R8"
+      },
+      "geuvadis": {
+        "source": "public_open_access",
+        "dataset_id": "GEUVADIS"
+      },
+      "1000g_phase3": {
+        "source": "public_open_access",
+        "dataset_id": "1000G_PHASE3"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_402_validate",
+        "engine": "ldsc",
+        "method_id": "validate.ev-402",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "All engines",
+          "priority": "P1"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

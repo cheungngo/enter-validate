@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-101"
+primary = ["false_unique_rate", "exact_equivalence_sensitivity"]
+secondary = ["null_space_dimension", "effective_rank", "indistinguishable_group_count", "abstention_rate"]
+report_uncertainty_intervals = true

@@ -1,0 +1,12 @@
+[study]
+id = "EV-102"
+
+[[hypotheses]]
+id = "EV-102-H1"
+statement = "Stacked multi-population LD operators reduce empirical null-space dimension under a shared-effect model."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-102-H2"
+statement = "Negative controls (same-population additions, duplicated labels) produce zero false refinement certificates."
+falsifiable = true

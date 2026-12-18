@@ -1,0 +1,4 @@
+[comparators]
+study_id = "EV-402"
+pinned_ids = ["COMP-SUSIE", "COMP-COLOC", "COMP-TWAS", "COMP-MR-IV"]
+reference_is_causal_ground_truth = false
