@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-105",
+    "title": "Missingness-Honest Molecular Evidence",
+    "mode": "empirical",
+    "seed": 103105
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "eqtl_catalogue_r8": {
+        "source": "public_open_access",
+        "dataset_id": "EQTL_CATALOGUE_R8"
+      },
+      "gtex_v8_public_sumstats": {
+        "source": "public_open_access",
+        "dataset_id": "GTEX_V8_PUBLIC_SUMSTATS"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_105_validate",
+        "engine": "core",
+        "method_id": "validate.ev-105",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "FMAP-R3",
+          "priority": "P0"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

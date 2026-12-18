@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-106",
+    "title": "Molecular Prediction Equivalence",
+    "mode": "empirical",
+    "seed": 103106
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "geuvadis": {
+        "source": "public_open_access",
+        "dataset_id": "GEUVADIS"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_106_validate",
+        "engine": "twas",
+        "method_id": "validate.ev-106",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "FMAP-R3 / ENTER-TWAS / ENTER-COLOC",
+          "priority": "P1"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

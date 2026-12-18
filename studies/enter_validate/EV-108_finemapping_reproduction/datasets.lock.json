@@ -1,0 +1,28 @@
+{
+  "study_id": "EV-108",
+  "public_only": true,
+  "synthetic_fallback": false,
+  "datasets": [
+    {
+      "dataset_id": "EQTL_CATALOGUE_FINEMAP",
+      "role": "primary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    },
+    {
+      "dataset_id": "EQTL_CATALOGUE_R8",
+      "role": "primary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    },
+    {
+      "dataset_id": "GEUVADIS",
+      "role": "secondary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    }
+  ]
+}

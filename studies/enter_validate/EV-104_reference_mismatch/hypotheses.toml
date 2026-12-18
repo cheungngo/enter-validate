@@ -1,0 +1,12 @@
+[study]
+id = "EV-104"
+
+[[hypotheses]]
+id = "EV-104-H1"
+statement = "External reference LD mismatch degrades PIP agreement and credible-set Jaccard similarity across arms A-G."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-104-H2"
+statement = "Pre-flight diagnostics achieve AUROC >= 0.85 for consequential mismatch without label-only rules."
+falsifiable = true

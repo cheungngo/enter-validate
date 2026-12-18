@@ -1,0 +1,51 @@
+[study]
+id = "EV-401"
+name = "Public Lipid Genomics Benchmark"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P1"
+phase = 4
+manuscript = "M6"
+seed = 103401
+
+[scope]
+package = "enter-genomics"
+research_programme = "All engines"
+validation_type = "integrated_end_to_end"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["GWAS_CATALOG_SUMSTATS", "EQTL_CATALOGUE_R8", "GTEX_V8_PUBLIC_SUMSTATS", "PGS_CATALOG_SCORES", "1000G_PHASE3"]
+secondary = ["PGS_CATALOG_EVALUATIONS", "GWAS_CATALOG_HARMONISATION"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 10
+partition_unit = "independent_study_or_cohort_lineage"
+
+[endpoints]
+primary = ["claim_retention_under_audit", "quarantined_experimental_leakage_count"]
+secondary = ["cross_tissue_consistency", "indeterminate_claim_rate"]
+
+[acceptance]
+max_quarantined_experimental_leakage = 0
+max_unsupported_causal_promotion = 0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

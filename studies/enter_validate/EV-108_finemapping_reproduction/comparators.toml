@@ -1,0 +1,4 @@
+[comparators]
+study_id = "EV-108"
+pinned_ids = ["COMP-SUSIE", "COMP-FINEMAP"]
+reference_is_causal_ground_truth = false

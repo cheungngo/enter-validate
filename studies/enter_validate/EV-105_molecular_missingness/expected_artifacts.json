@@ -1,0 +1,10 @@
+{
+  "study_id": "EV-105",
+  "artifacts": [
+    "execution_witness.json",
+    "reference_comparison.json",
+    "endpoints_summary.json",
+    "validation_gates_report.json",
+    "negative_findings_log.json"
+  ]
+}

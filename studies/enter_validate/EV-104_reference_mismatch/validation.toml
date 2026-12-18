@@ -1,0 +1,51 @@
+[study]
+id = "EV-104"
+name = "Reference-Panel Mismatch"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 2
+manuscript = "M2"
+seed = 103104
+
+[scope]
+package = "enter-fmap"
+research_programme = "FMAP-R2 / SHIELD-R4"
+validation_type = "diagnostic"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["GEUVADIS", "1000G_PHASE3", "1000G_30X"]
+secondary = ["EQTL_CATALOGUE_R8"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 1000
+partition_unit = "locus_reference_panel_cluster"
+
+[endpoints]
+primary = ["mismatch_auroc", "mismatch_sensitivity", "credible_set_jaccard", "pip_mean_abs_diff"]
+secondary = ["lead_variant_instability", "incremental_value_over_ld_norm"]
+
+[acceptance]
+min_mismatch_auroc = 0.85
+min_mismatch_sensitivity = 0.9
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

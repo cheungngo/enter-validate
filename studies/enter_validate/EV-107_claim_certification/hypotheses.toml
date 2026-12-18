@@ -1,0 +1,12 @@
+[study]
+id = "EV-107"
+
+[[hypotheses]]
+id = "EV-107-H1"
+statement = "ENTER-Cert achieves zero unsupported causal, clinical, or independent-replication certifications across 2,000 claim records."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-107-H2"
+statement = "Deterministic mathematical/contractual rules achieve 100% agreement and dual reviewers achieve Cohen's kappa >= 0.80."
+falsifiable = true

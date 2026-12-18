@@ -1,0 +1,12 @@
+[study]
+id = "EV-108"
+
+[[hypotheses]]
+id = "EV-108-H1"
+statement = "Mode A ingestion preserves variant identity, PIPs, and study metadata with zero silent variant drop."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-108-H2"
+statement = "Mode C remains explicitly BLOCKED_CAPABILITY until experimental estimators are implemented."
+falsifiable = true

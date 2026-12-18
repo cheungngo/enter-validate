@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-401"
+primary = ["claim_retention_under_audit", "quarantined_experimental_leakage_count"]
+secondary = ["cross_tissue_consistency", "indeterminate_claim_rate"]
+report_uncertainty_intervals = true

@@ -1,0 +1,35 @@
+{
+  "study_id": "EV-107",
+  "public_only": true,
+  "synthetic_fallback": false,
+  "datasets": [
+    {
+      "dataset_id": "1000G_PHASE3",
+      "role": "primary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    },
+    {
+      "dataset_id": "EQTL_CATALOGUE_R8",
+      "role": "primary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    },
+    {
+      "dataset_id": "GWAS_CATALOG_SUMSTATS",
+      "role": "primary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    },
+    {
+      "dataset_id": "PGS_CATALOG_EVALUATIONS",
+      "role": "secondary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    }
+  ]
+}

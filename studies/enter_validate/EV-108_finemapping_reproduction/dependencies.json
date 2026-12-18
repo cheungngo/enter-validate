@@ -1,0 +1,12 @@
+{
+  "study_id": "EV-108",
+  "missing_edge_semantics": "UNKNOWN_DEPENDENCE",
+  "primary_datasets": [
+    "EQTL_CATALOGUE_FINEMAP",
+    "EQTL_CATALOGUE_R8"
+  ],
+  "secondary_datasets": [
+    "GEUVADIS"
+  ],
+  "requires_overlap_audit": true
+}

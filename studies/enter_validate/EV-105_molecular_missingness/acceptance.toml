@@ -1,0 +1,8 @@
+[acceptance]
+study_id = "EV-105"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+max_silent_zero_imputation = 0
+max_missing_to_negative_conversion = 0
+max_unsupported_mechanism_claims = 0
+min_missingness_provenance_completeness = 1.0

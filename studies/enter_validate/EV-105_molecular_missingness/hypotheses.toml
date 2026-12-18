@@ -1,0 +1,12 @@
+[study]
+id = "EV-105"
+
+[[hypotheses]]
+id = "EV-105-H1"
+statement = "Typed missingness prevents silent zero-imputation and conversion of missing evidence into negative evidence."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-105-H2"
+statement = "Complete missingness provenance is preserved across all 9 missingness categories."
+falsifiable = true

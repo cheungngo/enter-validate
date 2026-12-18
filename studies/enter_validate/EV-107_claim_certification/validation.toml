@@ -1,0 +1,55 @@
+[study]
+id = "EV-107"
+name = "ENTER-Cert Empirical Claim Certification"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P0"
+phase = 1
+manuscript = "M5"
+seed = 103107
+
+[scope]
+package = "enter-fmap"
+research_programme = "FMAP-R4"
+validation_type = "adjudication"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["1000G_PHASE3", "EQTL_CATALOGUE_R8", "GWAS_CATALOG_SUMSTATS"]
+secondary = ["PGS_CATALOG_EVALUATIONS"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 2000
+partition_unit = "adjudicated_challenge_case"
+
+[endpoints]
+primary = ["selective_risk", "decision_coverage", "reviewer_cohens_kappa"]
+secondary = ["false_rejection_rate", "correct_abstention_rate", "zero_error_upper_bound"]
+
+[acceptance]
+max_unsupported_causal_certification = 0
+max_unsupported_clinical_certification = 0
+max_false_independent_replication = 0
+max_missing_as_contradiction = 0
+min_deterministic_rule_agreement = 1.0
+min_reviewer_cohens_kappa = 0.8
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

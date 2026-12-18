@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-108",
+    "title": "Empirical Fine-Mapping Reproduction",
+    "mode": "empirical",
+    "seed": 103108
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "eqtl_catalogue_finemap": {
+        "source": "public_open_access",
+        "dataset_id": "EQTL_CATALOGUE_FINEMAP"
+      },
+      "eqtl_catalogue_r8": {
+        "source": "public_open_access",
+        "dataset_id": "EQTL_CATALOGUE_R8"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_108_validate",
+        "engine": "core",
+        "method_id": "validate.ev-108",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "ENTER-FMAP",
+          "priority": "P1"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

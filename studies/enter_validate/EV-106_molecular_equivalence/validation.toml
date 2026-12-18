@@ -1,0 +1,50 @@
+[study]
+id = "EV-106"
+name = "Molecular Prediction Equivalence"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P1"
+phase = 2
+manuscript = "M3"
+seed = 103106
+
+[scope]
+package = "enter-fmap"
+research_programme = "FMAP-R3 / ENTER-TWAS / ENTER-COLOC"
+validation_type = "diagnostic"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["GEUVADIS"]
+secondary = ["1000G_PHASE3"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 445
+partition_unit = "held_out_donor"
+
+[endpoints]
+primary = ["predicted_expression_effective_rank", "non_identifiable_gene_coeff_rate"]
+secondary = ["held_out_expression_r2", "combined_prediction_stability"]
+
+[acceptance]
+max_false_unique_gene_certification = 0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

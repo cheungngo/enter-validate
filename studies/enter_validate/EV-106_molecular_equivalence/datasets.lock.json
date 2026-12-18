@@ -1,0 +1,21 @@
+{
+  "study_id": "EV-106",
+  "public_only": true,
+  "synthetic_fallback": false,
+  "datasets": [
+    {
+      "dataset_id": "GEUVADIS",
+      "role": "primary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    },
+    {
+      "dataset_id": "1000G_PHASE3",
+      "role": "secondary",
+      "access_tier": "open_access",
+      "sha256": "PENDING_ACQUISITION",
+      "local_path": null
+    }
+  ]
+}

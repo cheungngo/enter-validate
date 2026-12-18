@@ -1,0 +1,12 @@
+[study]
+id = "EV-106"
+
+[[hypotheses]]
+id = "EV-106-H1"
+statement = "Predicted-expression covariance Sigma_Ehat = W^T R W exhibits non-trivial rank deficiency across cis-windows."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-106-H2"
+statement = "Combined molecular predictions can remain stable while individual gene attributions are non-identifiable."
+falsifiable = true

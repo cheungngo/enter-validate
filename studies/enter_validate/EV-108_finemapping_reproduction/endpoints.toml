@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-108"
+primary = ["variant_harmonisation_rate", "pip_mean_abs_diff", "credible_set_jaccard"]
+secondary = ["credible_set_size_diff", "abstention_behaviour"]
+report_uncertainty_intervals = true

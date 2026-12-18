@@ -1,0 +1,12 @@
+[study]
+id = "EV-103"
+
+[[hypotheses]]
+id = "EV-103-H1"
+statement = "Empirical LD matrices exhibit near-singularity, rank deficiency, exact redundancy, and finite-precision sensitivity."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-103-H2"
+statement = "ENTER-FMAP detects unusable numerical conditions with zero silent repair or failure-to-zero conversion."
+falsifiable = true

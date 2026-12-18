@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "EV-401",
+    "title": "Public Lipid Genomics Benchmark",
+    "mode": "empirical",
+    "seed": 103401
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "gwas_catalog_sumstats": {
+        "source": "public_open_access",
+        "dataset_id": "GWAS_CATALOG_SUMSTATS"
+      },
+      "eqtl_catalogue_r8": {
+        "source": "public_open_access",
+        "dataset_id": "EQTL_CATALOGUE_R8"
+      },
+      "gtex_v8_public_sumstats": {
+        "source": "public_open_access",
+        "dataset_id": "GTEX_V8_PUBLIC_SUMSTATS"
+      },
+      "pgs_catalog_scores": {
+        "source": "public_open_access",
+        "dataset_id": "PGS_CATALOG_SCORES"
+      },
+      "1000g_phase3": {
+        "source": "public_open_access",
+        "dataset_id": "1000G_PHASE3"
+      }
+    }
+  },
+  "analysis": {
+    "tasks": [
+      {
+        "task_id": "ev_401_validate",
+        "engine": "ldsc",
+        "method_id": "validate.ev-401",
+        "config": {
+          "programme": "ENTER-VALIDATE",
+          "target": "All engines",
+          "priority": "P1"
+        }
+      }
+    ]
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-106"
+primary = ["predicted_expression_effective_rank", "non_identifiable_gene_coeff_rate"]
+secondary = ["held_out_expression_r2", "combined_prediction_stability"]
+report_uncertainty_intervals = true

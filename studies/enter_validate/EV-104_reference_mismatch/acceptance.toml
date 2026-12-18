@@ -1,0 +1,6 @@
+[acceptance]
+study_id = "EV-104"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+min_mismatch_auroc = 0.85
+min_mismatch_sensitivity = 0.9

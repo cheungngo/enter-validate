@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-107"
+primary = ["selective_risk", "decision_coverage", "reviewer_cohens_kappa"]
+secondary = ["false_rejection_rate", "correct_abstention_rate", "zero_error_upper_bound"]
+report_uncertainty_intervals = true

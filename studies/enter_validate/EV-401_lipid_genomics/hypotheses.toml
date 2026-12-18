@@ -1,0 +1,12 @@
+[study]
+id = "EV-401"
+
+[[hypotheses]]
+id = "EV-401-H1"
+statement = "End-to-end lipid integration across 10 prespecified loci (LDLR, PCSK9, APOB, APOE, CETP, LPL, SORT1, ANGPTL3, ABCG5, ABCG8) preserves quarantine of experimental outputs."
+falsifiable = true
+
+[[hypotheses]]
+id = "EV-401-H2"
+statement = "Identification and dependence auditing reduces unsupported claims without suppressing reproducible signals."
+falsifiable = true

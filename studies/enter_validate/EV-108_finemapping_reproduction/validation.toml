@@ -1,0 +1,51 @@
+[study]
+id = "EV-108"
+name = "Empirical Fine-Mapping Reproduction"
+programme = "ENTER-VALIDATE"
+mode = "empirical"
+status = "PREREGISTERED"
+priority = "P1"
+phase = 2
+manuscript = "M3"
+seed = 103108
+
+[scope]
+package = "enter-fmap"
+research_programme = "ENTER-FMAP"
+validation_type = "reproduction"
+estimator_validation = false
+
+[data_policy]
+public_only = true
+synthetic_data = false
+synthetic_fallback = false
+controlled_access = false
+require_checksum = true
+require_license_metadata = true
+require_cohort_identity = true
+
+[datasets]
+primary = ["EQTL_CATALOGUE_FINEMAP", "EQTL_CATALOGUE_R8"]
+secondary = ["GEUVADIS"]
+
+[analysis]
+genome_build = "GRCh38"
+target_units = 1000
+partition_unit = "independent_genomic_region"
+
+[endpoints]
+primary = ["variant_harmonisation_rate", "pip_mean_abs_diff", "credible_set_jaccard"]
+secondary = ["credible_set_size_diff", "abstention_behaviour"]
+
+[acceptance]
+min_variant_harmonisation_rate = 0.99
+max_unexplained_discrepancies = 0
+
+[governance]
+experimental = true
+experimental_promotion = false
+bar_increment = 0
+causal_promotion = false
+clinical_promotion = false
+require_execution_witness = true
+require_independent_reference = true

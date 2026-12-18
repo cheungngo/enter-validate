@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-104"
+primary = ["mismatch_auroc", "mismatch_sensitivity", "credible_set_jaccard", "pip_mean_abs_diff"]
+secondary = ["lead_variant_instability", "incremental_value_over_ld_norm"]
+report_uncertainty_intervals = true

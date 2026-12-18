@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-103"
+primary = ["quarantine_sensitivity", "false_quarantine_rate"]
+secondary = ["silent_numerical_repair_count", "unrecorded_regularisation_count", "quarantine_reproducibility"]
+report_uncertainty_intervals = true

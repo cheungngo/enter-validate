@@ -1,0 +1,12 @@
+[analysis_plan]
+study_id = "EV-107"
+genome_build = "GRCh38"
+partition_unit = "adjudicated_challenge_case"
+target_units = 2000
+development_fraction = 0.40
+validation_fraction = 0.30
+locked_test_fraction = 0.30
+confirmatory_multiple_testing = "holm"
+exploratory_multiple_testing = "benjamini_hochberg_fdr"
+confidence_level = 0.95
+seed = 103107

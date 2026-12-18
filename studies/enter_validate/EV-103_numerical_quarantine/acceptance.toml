@@ -1,0 +1,10 @@
+[acceptance]
+study_id = "EV-103"
+bar_increment = 0
+collapse_dimensions_to_scalar = false
+min_unusable_detection_sensitivity = 1.0
+max_silent_numerical_repair = 0
+max_unrecorded_regularisation = 0
+max_unrecorded_pseudoinverse = 0
+max_numerical_failure_to_zero = 0
+min_quarantine_reproducibility = 0.999

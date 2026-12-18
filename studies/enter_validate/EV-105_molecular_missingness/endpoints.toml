@@ -1,0 +1,5 @@
+[endpoints]
+study_id = "EV-105"
+primary = ["silent_zero_imputation_count", "missing_to_negative_count", "missingness_provenance_completeness"]
+secondary = ["gene_ranking_instability", "abstention_frequency"]
+report_uncertainty_intervals = true

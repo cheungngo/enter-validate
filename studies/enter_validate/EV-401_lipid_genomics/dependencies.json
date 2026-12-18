@@ -1,0 +1,16 @@
+{
+  "study_id": "EV-401",
+  "missing_edge_semantics": "UNKNOWN_DEPENDENCE",
+  "primary_datasets": [
+    "GWAS_CATALOG_SUMSTATS",
+    "EQTL_CATALOGUE_R8",
+    "GTEX_V8_PUBLIC_SUMSTATS",
+    "PGS_CATALOG_SCORES",
+    "1000G_PHASE3"
+  ],
+  "secondary_datasets": [
+    "PGS_CATALOG_EVALUATIONS",
+    "GWAS_CATALOG_HARMONISATION"
+  ],
+  "requires_overlap_audit": true
+}

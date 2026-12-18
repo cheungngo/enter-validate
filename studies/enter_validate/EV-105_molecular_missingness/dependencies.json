@@ -1,0 +1,13 @@
+{
+  "study_id": "EV-105",
+  "missing_edge_semantics": "UNKNOWN_DEPENDENCE",
+  "primary_datasets": [
+    "EQTL_CATALOGUE_R8",
+    "GTEX_V8_PUBLIC_SUMSTATS"
+  ],
+  "secondary_datasets": [
+    "GEUVADIS",
+    "GWAS_CATALOG_SUMSTATS"
+  ],
+  "requires_overlap_audit": true
+}
