@@ -328,8 +328,8 @@ def test_metrics_statistics_partitions_and_comparators(tmp_path: Path) -> None:
 
 def test_ev404_all_18_mandatory_governance_challenges_pass() -> None:
     report = run_all_governance_challenges()
-    assert report["total_challenges"] == 36
-    assert report["passed_challenges"] == 36
+    assert report["total_challenges"] == 60
+    assert report["passed_challenges"] == 60
     assert report["failed_challenges"] == 0
     assert report["all_mandatory_passed"] is True
     assert report["allow_weighted_offset"] is False

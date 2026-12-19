@@ -1,0 +1,264 @@
+[meta]
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+public_only = true
+controlled_access_allowed = false
+synthetic_genomic_data_allowed = false
+
+[[external_datasets]]
+id = "D11"
+name = "Human Genome Diversity Project (HGDP)"
+cohort_id = "COHORT_HGDP"
+access_class = "A0"
+independence_class = "I4"
+readiness_level = "D1"
+priority = "P0"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D12"
+name = "Harmonised HGDP + 1000 Genomes"
+cohort_id = "COHORT_HGDP_1KG"
+access_class = "A0"
+independence_class = "I1"
+readiness_level = "D1"
+priority = "P0"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D13"
+name = "MAGE (Multi-ancestry Analysis of Gene Expression)"
+cohort_id = "COHORT_1KG_MAGE"
+archive_id = "zenodo:10535719"
+doi = "10.5281/zenodo.10535719"
+access_class = "A0"
+independence_class = "I3"
+readiness_level = "D2"
+priority = "P0"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D14"
+name = "BioBank Japan Quantitative Traits (58 traits, n=162,255)"
+cohort_id = "COHORT_BBJ"
+archive_id = "NHA000070"
+source_dataset_id = "hum0014.v8.58qt.v1"
+genome_build = "GRCh37"
+access_class = "A1"
+independence_class = "I5"
+readiness_level = "D1"
+priority = "P0"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D15"
+name = "Korean Cancer Prevention Study II (KCPS2, n=153,950)"
+cohort_id = "COHORT_KCPS2"
+archive_id = "zenodo:15132424"
+doi = "10.5281/zenodo.15132424"
+access_class = "A1"
+independence_class = "I5"
+readiness_level = "D2"
+priority = "P0"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D16"
+name = "Korean Genome and Epidemiology Study (KoGES)"
+cohort_id = "COHORT_KOGES"
+archive_id = "zenodo:7042518"
+doi = "10.5281/zenodo.7042518"
+access_class = "A1"
+independence_class = "I4"
+readiness_level = "D2"
+priority = "P0"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D17"
+name = "Taiwan Biobank Quantitative Traits (GCP000702)"
+cohort_id = "COHORT_TWB"
+archive_id = "GCST90278615"
+access_class = "A1"
+independence_class = "I4"
+readiness_level = "D2"
+priority = "P0"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D18"
+name = "Taiwan Precision Medicine Initiative (TPMI)"
+cohort_id = "COHORT_TPMI"
+access_class = "A1"
+independence_class = "I4"
+readiness_level = "D1"
+priority = "P1"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D19"
+name = "Pan-UK Biobank Public Summary Statistics"
+cohort_id = "COHORT_UKB"
+access_class = "A1"
+independence_class = "I3"
+readiness_level = "D1"
+priority = "P0"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D20"
+name = "Global Lipids Genetics Consortium (GLGC 2021)"
+cohort_id = "CONSORTIUM_GLGC"
+access_class = "A1"
+independence_class = "I3"
+readiness_level = "D1"
+priority = "P0"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D21"
+name = "Blood Cell Consortium (BCX / BCX2)"
+cohort_id = "CONSORTIUM_BCX"
+access_class = "A1"
+independence_class = "I3"
+readiness_level = "D1"
+priority = "P0"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D22"
+name = "AWI-Gen African Lipid GWAS (GCST90101744)"
+cohort_id = "COHORT_AWIGEN"
+archive_id = "GCST90101744"
+access_class = "A1"
+independence_class = "I5"
+readiness_level = "D2"
+priority = "P0"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D23"
+name = "APCDR African Cohort Summary Statistics (GCST009042)"
+cohort_id = "COHORT_APCDR"
+archive_id = "GCST009042"
+access_class = "A1"
+independence_class = "I3"
+readiness_level = "D2"
+priority = "P1"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D24"
+name = "eQTLGen Consortium Phase 1 cis-eQTLs"
+cohort_id = "CONSORTIUM_EQTLGEN"
+access_class = "A1"
+independence_class = "I3"
+readiness_level = "D1"
+priority = "P0"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D25"
+name = "Open Targets Published Credible Sets & Colocalisation"
+cohort_id = "PLATFORM_OPENTARGETS"
+access_class = "A2"
+independence_class = "I1"
+readiness_level = "D1"
+priority = "P1"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D26"
+name = "China Kadoorie Biobank Public Browser Results"
+cohort_id = "COHORT_CKB"
+access_class = "A2"
+independence_class = "I4"
+readiness_level = "D1"
+priority = "P1"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D27"
+name = "Published Cross-Population PGS Lipid Models & Evaluations (13 scores, 57 records)"
+cohort_id = "PGS_CATALOG_LIPIDS"
+archive_id = "PGP000045;PGP000046;PGP000078;PGP000313;PGP000493"
+access_class = "A2"
+independence_class = "I2"
+readiness_level = "D4"
+priority = "P0"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D28"
+name = "Published Independent Blood-Score Evaluations"
+cohort_id = "PGS_CATALOG_BLOOD"
+access_class = "A2"
+independence_class = "I2"
+readiness_level = "D1"
+priority = "P0"
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D29"
+name = "UK Biobank Five-Fold GWAS Results (Zenodo 14612130)"
+cohort_id = "COHORT_UKB"
+archive_id = "zenodo:14612130"
+doi = "10.5281/zenodo.14612130"
+access_class = "A1"
+independence_class = "I1"
+readiness_level = "D2"
+priority = "P1"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[external_datasets]]
+id = "D30"
+name = "Curated African Ancestry Blood & Glycaemic Statistics (Zenodo 8060264)"
+cohort_id = "CONSORTIUM_BCX"
+archive_id = "zenodo:8060264"
+doi = "10.5281/zenodo.8060264"
+access_class = "A1"
+independence_class = "I1"
+readiness_level = "D2"
+priority = "P1"
+source_documentation_verified = true
+empirical_validation_completed = false
+automatic_promotion = false
+
+[[policy_exclusions]]
+name = "FinnGen DF13 Summary Statistics"
+access_class = "A3"
+status = "HOLD_POLICY_REVIEW"
+reason = "Requires completion of online access form prior to download."
+
+[[policy_exclusions]]
+name = "UK Biobank / All of Us / dbGaP / EGA / GTEx Individual-Level Data"
+access_class = "A5"
+status = "EXCLUDED"
+reason = "Controlled-access participant observations prohibited under public-only policy."

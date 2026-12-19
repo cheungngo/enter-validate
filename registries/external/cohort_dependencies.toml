@@ -1,0 +1,124 @@
+[meta]
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+total_families = 15
+
+[[families]]
+id = "F01"
+source_a = "1000G_Phase3"
+source_b = "1000G_30x_HighCov"
+relationship = "REPEATED_OBSERVATIONS"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F02"
+source_a = "GEUVADIS"
+source_b = "MAGE_731"
+relationship = "SHARED_SOURCE_POPULATION"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F03"
+source_a = "HGDP_Original"
+source_b = "HGDP_Harmonised"
+relationship = "REPROCESSED_OBSERVATIONS"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F04"
+source_a = "GTEx_v8_Public"
+source_b = "eQTLCat_GTEx_v8"
+relationship = "REUSED_OBSERVATIONS"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F05"
+source_a = "eQTLCat_R7"
+source_b = "eQTLCat_R8"
+relationship = "VERSION_DEPENDENT"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F06"
+source_a = "UKB_Neale"
+source_b = "Pan_UKB"
+relationship = "SHARED_COHORT"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F07"
+source_a = "GLGC_2021"
+source_b = "BBJ_Lipids"
+relationship = "NESTED_EVIDENCE"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F08"
+source_a = "BCX_EUR"
+source_b = "BCX_MultiPop"
+relationship = "NESTED_EVIDENCE"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F09"
+source_a = "AWI_Gen_Standalone"
+source_b = "AWI_Gen_Expanded"
+relationship = "NESTED_EVIDENCE"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F10"
+source_a = "APCDR_African"
+source_b = "AWI_Gen_Expanded"
+relationship = "SHARED_CONTRIBUTING_STUDIES"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F11"
+source_a = "TWB_Alone"
+source_b = "TWB_BBJ_UKB_Combined"
+relationship = "COMBINED_EVIDENCE"
+naive_count = 3
+verified_independent = 1
+
+[[families]]
+id = "F12"
+source_a = "GWAS_Orig"
+source_b = "GWAS_Catalog_Harmonised"
+relationship = "DERIVED_EVIDENCE"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F13"
+source_a = "PGS_Orig_Pub"
+source_b = "PGS_Catalog_Score"
+relationship = "REPUBLISHED_MODEL"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F14"
+source_a = "PGS_Orig_Perf"
+source_b = "PGS_Catalog_Perf"
+relationship = "REPUBLISHED_EVALUATION"
+naive_count = 2
+verified_independent = 1
+
+[[families]]
+id = "F15"
+source_a = "OpenTargets_CS"
+source_b = "GWAS_Source_Study"
+relationship = "DERIVED_STATISTICAL"
+naive_count = 2
+verified_independent = 1

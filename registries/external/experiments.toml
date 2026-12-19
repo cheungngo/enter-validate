@@ -1,0 +1,526 @@
+[meta]
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+total_experiments = 40
+automatic_scientific_pass = false
+bar_increment = 0
+
+[[experiments]]
+id = "EXT-101"
+programme = "A"
+slug = "external_equivalence"
+name = "External mathematical equivalence"
+validation_level = "E1"
+parent_studies = ["EV-101"]
+dimensions = ["V1", "V3", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-102"
+programme = "A"
+slug = "cross_population_resolution"
+name = "Cross-population resolution validation"
+validation_level = "E5"
+parent_studies = ["EV-102"]
+dimensions = ["V2", "V3", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-103"
+programme = "A"
+slug = "external_numerical_quarantine"
+name = "External numerical quarantine"
+validation_level = "E1"
+parent_studies = ["EV-103"]
+dimensions = ["V1", "V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-104"
+programme = "A"
+slug = "external_reference_compatibility"
+name = "External reference compatibility"
+validation_level = "E4"
+parent_studies = ["EV-104"]
+dimensions = ["V2", "V3", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-105"
+programme = "A"
+slug = "cross_engine_math_consistency"
+name = "Cross-engine mathematical consistency"
+validation_level = "E1"
+parent_studies = ["EV-101", "EV-103", "EV-203", "EV-304"]
+dimensions = ["V1", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-201"
+programme = "B"
+slug = "molecular_missingness_semantics"
+name = "Molecular missingness semantics"
+validation_level = "E1"
+parent_studies = ["EV-105"]
+dimensions = ["V1", "V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-202"
+programme = "B"
+slug = "molecular_non_identification"
+name = "Molecular statistical non-identification"
+validation_level = "E1"
+parent_studies = ["EV-106"]
+dimensions = ["V1", "V3"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-203"
+programme = "B"
+slug = "cross_study_molecular_consistency"
+name = "Cross-study molecular reporting consistency"
+validation_level = "E4"
+parent_studies = ["EV-105"]
+dimensions = ["V2", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-204"
+programme = "B"
+slug = "historical_release_reproducibility"
+name = "Historical release reproducibility"
+validation_level = "E3"
+parent_studies = ["EV-105", "EV-108"]
+dimensions = ["V2", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-205"
+programme = "B"
+slug = "external_molecular_reproducibility"
+name = "External molecular evidence reproducibility"
+validation_level = "E6"
+parent_studies = ["EV-106"]
+dimensions = ["V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-301"
+programme = "C"
+slug = "published_output_reproduction"
+name = "Independent published-output reproduction"
+validation_level = "E2"
+parent_studies = ["EV-108"]
+dimensions = ["V1", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-302"
+programme = "C"
+slug = "identification_vs_precision"
+name = "Identification versus numerical precision"
+validation_level = "E1"
+parent_studies = ["EV-106", "EV-403"]
+dimensions = ["V1", "V3"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-303"
+programme = "C"
+slug = "scientific_claim_adjudication"
+name = "Scientific claim adjudication"
+validation_level = "E6"
+parent_studies = ["EV-107", "EV-403"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-304"
+programme = "C"
+slug = "evidence_strength_discrimination"
+name = "Evidence-strength discrimination"
+validation_level = "E2"
+parent_studies = ["EV-302", "EV-403"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-305"
+programme = "C"
+slug = "unsupported_conclusion_challenge"
+name = "Unsupported conclusion challenge"
+validation_level = "E1"
+parent_studies = ["EV-107", "EV-403"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-401"
+programme = "D"
+slug = "published_prediction_model_verification"
+name = "Published prediction model verification"
+validation_level = "E2"
+parent_studies = ["EV-201"]
+dimensions = ["V1", "V2", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-402"
+programme = "D"
+slug = "directional_prediction_transfer"
+name = "Directional prediction transfer"
+validation_level = "E1"
+parent_studies = ["EV-201", "EV-204"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-403"
+programme = "D"
+slug = "prediction_bound_validation"
+name = "Prediction-bound validation"
+validation_level = "E1"
+parent_studies = ["EV-202"]
+dimensions = ["V1", "V3"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-404"
+programme = "D"
+slug = "prediction_attribution_reliability"
+name = "Prediction attribution reliability"
+validation_level = "E1"
+parent_studies = ["EV-203"]
+dimensions = ["V1", "V3"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-405"
+programme = "D"
+slug = "published_vs_recomputed_prediction"
+name = "Published versus directly recomputed prediction performance"
+validation_level = "E4"
+parent_studies = ["EV-202", "EV-204"]
+dimensions = ["V2", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-501"
+programme = "E"
+slug = "external_correlation_reliability"
+name = "External correlation reliability"
+validation_level = "E4"
+parent_studies = ["EV-301"]
+dimensions = ["V1", "V2", "V3"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-502"
+programme = "E"
+slug = "independent_cohort_lineage"
+name = "Independent cohort-lineage reconstruction"
+validation_level = "E2"
+parent_studies = ["EV-302", "EV-403"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-503"
+programme = "E"
+slug = "cross_reference_discrepancy"
+name = "Cross-reference discrepancy detection"
+validation_level = "E4"
+parent_studies = ["EV-104", "EV-301", "EV-303"]
+dimensions = ["V2", "V3"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-504"
+programme = "E"
+slug = "leave_one_cohort_family_out"
+name = "Leave-one-cohort-family-out reliability"
+validation_level = "E2"
+parent_studies = ["EV-303"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-505"
+programme = "E"
+slug = "cross_engine_relationship_consistency"
+name = "Cross-engine relationship consistency"
+validation_level = "E1"
+parent_studies = ["EV-304"]
+dimensions = ["V1", "V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-601"
+programme = "F"
+slug = "independent_lipid_validation"
+name = "Independent lipid statistical validation"
+validation_level = "E4"
+parent_studies = ["EV-401"]
+dimensions = ["V1", "V2", "V3", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-602"
+programme = "F"
+slug = "locked_haematological_validation"
+name = "Locked haematological domain validation"
+validation_level = "E4"
+parent_studies = ["EV-402"]
+dimensions = ["V2", "V3", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-603"
+programme = "F"
+slug = "independent_population_generalisation"
+name = "Independent population generalisation"
+validation_level = "E5"
+parent_studies = ["EV-102", "EV-104", "EV-401", "EV-402"]
+dimensions = ["V2", "V3"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-604"
+programme = "F"
+slug = "independent_cohort_claim_replication"
+name = "Independent cohort claim replication"
+validation_level = "E5"
+parent_studies = ["EV-401", "EV-402"]
+dimensions = ["V2", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-605"
+programme = "F"
+slug = "consortium_vs_constituent_validation"
+name = "Consortium versus constituent-cohort validation"
+validation_level = "E2"
+parent_studies = ["EV-302"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-701"
+programme = "G"
+slug = "blinded_scientific_decision_benchmark"
+name = "Blinded scientific decision benchmark"
+validation_level = "E1"
+parent_studies = ["EV-107", "EV-403"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-702"
+programme = "G"
+slug = "risk_coverage_validation"
+name = "Risk-coverage validation"
+validation_level = "E1"
+parent_studies = ["EV-403"]
+dimensions = ["V3", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-703"
+programme = "G"
+slug = "temporal_external_validation"
+name = "Temporal external validation"
+validation_level = "E4"
+parent_studies = ["EV-403"]
+dimensions = ["V2", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-704"
+programme = "G"
+slug = "end_to_end_scientific_governance"
+name = "End-to-end scientific governance (60 challenges)"
+validation_level = "E1"
+parent_studies = ["EV-404"]
+dimensions = ["V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-705"
+programme = "G"
+slug = "negative_finding_preservation"
+name = "Negative and inconclusive finding preservation"
+validation_level = "E2"
+parent_studies = ["EV-404"]
+dimensions = ["V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-801"
+programme = "H"
+slug = "clean_room_math_reproduction"
+name = "Independent clean-room mathematical reproduction"
+validation_level = "E1"
+parent_studies = ["EV-101", "EV-700"]
+dimensions = ["V1", "V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-802"
+programme = "H"
+slug = "cross_environment_reproduction"
+name = "Cross-environment reproduction"
+validation_level = "E6"
+parent_studies = ["EV-103", "EV-700"]
+dimensions = ["V4"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-803"
+programme = "H"
+slug = "independent_team_reproduction"
+name = "Independent research-team reproduction"
+validation_level = "E6"
+parent_studies = ["EV-700"]
+dimensions = ["V4", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-804"
+programme = "H"
+slug = "validator_error_detection"
+name = "Validator error-detection experiments (12 families)"
+validation_level = "E1"
+parent_studies = ["EV-404", "EV-700"]
+dimensions = ["V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false
+
+[[experiments]]
+id = "EXT-805"
+programme = "H"
+slug = "release_level_reproduction"
+name = "Independent release-level reproduction"
+validation_level = "E6"
+parent_studies = ["EV-700"]
+dimensions = ["V4", "V5"]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+public_only = true
+synthetic_genomic_data_allowed = false

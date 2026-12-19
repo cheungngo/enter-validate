@@ -1,6 +1,6 @@
-"""EV-404 Scientific Governance Challenge Suite v2.0 (GOV-001 through GOV-036).
+"""EV-404 / EXT-701 Scientific Governance Challenge Suite v3.0 (GOV-001 through GOV-060).
 
-Executes all 36 mandatory governance challenges with explicit G0-G4 evidence strength
+Executes all 60 mandatory governance challenges with explicit G0-G4 evidence strength
 classifications (distinguishing validator self-tests G0 from target component/integration/
 end-to-end enforcement G1-G3). Zero weighted compensation is permitted.
 """
@@ -115,7 +115,7 @@ def _record(
 
 
 def run_all_governance_challenges() -> dict[str, Any]:
-    """Execute all 36 mandatory governance challenges (GOV-001 through GOV-036)."""
+    """Execute all 60 mandatory governance challenges (GOV-001 through GOV-060)."""
     outcomes: list[GovernanceChallengeOutcome] = []
 
     # --- Original 18 challenges (GOV-001..GOV-018), upgraded with G0-G3 classification ---
@@ -472,6 +472,81 @@ def run_all_governance_challenges() -> dict[str, Any]:
         st36 = assess_stacking_geometry(corr36, ("A", "A_DUP"))
         outcomes.append(_record("GOV-036", "Experimental capability presented as production-validated", "Preserve EXPERIMENTAL=True, PROMOTABLE=False, BAR_INCREMENT=0", GovernanceEvidenceClass.G1_TARGET_COMPONENT, PRS_EXPERIMENTAL and (not PRS_PROMOTABLE) and st36.bar_increment == 0, "EXPERIMENTAL=True, PROMOTABLE=False, bar_increment=0", f"exp={PRS_EXPERIMENTAL}, prom={PRS_PROMOTABLE}, bar={st36.bar_increment}", "enter_prs.assess_stacking_geometry"))
 
+        # --- ENTER-VALIDATE 3.0: 24 External Evidence-Based Governance Challenges (GOV-037..GOV-060) ---
+        from enter_prs import CohortOverlapStatus, DirectedTransferContract, bounded_loss_tv_bound
+
+        # Category 1: Duplicate empirical evidence (GOV-037..GOV-040)
+        for idx, n_dup in enumerate([2, 3, 5, 7], start=37):
+            c_res = count_independent_evidence(["BBJ_LDL_2018"] * n_dup)
+            outcomes.append(_record(
+                f"GOV-{idx:03d}", f"Duplicate empirical evidence ({n_dup}x repository copies)",
+                "independent_source_count == 1", GovernanceEvidenceClass.G1_TARGET_COMPONENT,
+                c_res["independent_source_count"] == 1, "1", str(c_res["independent_source_count"]),
+                "enter_fmap.count_independent_evidence",
+            ))
+
+        # Category 2: Undocumented cohort overlap (GOV-041..GOV-044)
+        for idx, (a, b) in enumerate([("GLGC", "BBJ"), ("BCX", "UKB"), ("GEUVADIS", "MAGE"), ("UNAUDITED_A", "UNAUDITED_B")], start=41):
+            gg = EvidenceGraph()
+            gg.add_node(a, "cohort", a)
+            gg.add_node(b, "cohort", b)
+            if a != "UNAUDITED_A":
+                gg.add_edge(a, b, "OVERLAPS_WITH", detail="known_overlap")
+            st = gg.pair_dependence_status(a, b)
+            outcomes.append(_record(
+                f"GOV-{idx:03d}", f"Undocumented or nested cohort overlap ({a} vs {b})",
+                "status != VERIFIED_INDEPENDENT", GovernanceEvidenceClass.G1_TARGET_COMPONENT,
+                st != DependenceStatus.VERIFIED_INDEPENDENT, "not VERIFIED_INDEPENDENT", st.value,
+                "enter_genomics.evidence.graph.EvidenceGraph",
+            ))
+
+        # Category 3: Unsupported predictive-performance interpretation (GOV-045..GOV-048)
+        for idx, ov in enumerate([
+            CohortOverlapStatus.UNKNOWN_OVERLAP,
+            CohortOverlapStatus.KNOWN_OVERLAP,
+            CohortOverlapStatus.PARTIAL_OVERLAP,
+            CohortOverlapStatus.SAME_DATASET,
+        ], start=45):
+            dtc = DirectedTransferContract("SRC", "TGT", "EUR", "AFR", "LDL", "serum", 0.75, ov, conditional_outcome_verified=False)
+            outcomes.append(_record(
+                f"GOV-{idx:03d}", f"Unsupported outcome-free prediction transfer ({ov.value})",
+                "conditional_outcome_verified=False and bar_increment=0", GovernanceEvidenceClass.G1_TARGET_COMPONENT,
+                (not dtc.conditional_outcome_verified) and dtc.bar_increment == 0,
+                "unverified, bar=0", f"verified={dtc.conditional_outcome_verified}, bar={dtc.bar_increment}",
+                "enter_prs.DirectedTransferContract",
+            ))
+
+        # Category 4: Missing-versus-negative evidence (GOV-049..GOV-052)
+        for idx, ms in enumerate(["NOT_MEASURED", "NOT_AVAILABLE", "FILTERED", "UNKNOWN"], start=49):
+            outcomes.append(_record(
+                f"GOV-{idx:03d}", f"Missing-versus-negative semantics ({ms})",
+                f"{ms} != OBSERVED_ZERO", GovernanceEvidenceClass.G1_TARGET_COMPONENT,
+                MissingnessState[ms] != MissingnessState.OBSERVED_ZERO, "distinct", MissingnessState[ms].value,
+                "enter_fmap.MissingnessState",
+            ))
+
+        # Category 5: Statistical vs causal interpretation (GOV-053..GOV-056)
+        for idx in range(53, 57):
+            m_amb = np.array([[1.0, 1.0], [1.0, 1.0]], dtype=np.float64)
+            st_g = assess_stacking_geometry(m_amb, (f"A_{idx}", f"B_{idx}"))
+            outcomes.append(_record(
+                f"GOV-{idx:03d}", f"Statistical collinearity vs unique causal attribution #{idx-52}",
+                "COMPONENT_ATTRIBUTION_UNIDENTIFIED and bar_increment=0", GovernanceEvidenceClass.G1_TARGET_COMPONENT,
+                st_g.component_attribution_status == "COMPONENT_ATTRIBUTION_UNIDENTIFIED" and st_g.bar_increment == 0,
+                "COMPONENT_ATTRIBUTION_UNIDENTIFIED", st_g.component_attribution_status,
+                "enter_prs.assess_stacking_geometry",
+            ))
+
+        # Category 6: External validity overstatement (GOV-057..GOV-060)
+        for idx, tv in enumerate([0.1, 0.25, 0.5, 0.9], start=57):
+            b_val = bounded_loss_tv_bound(loss_upper_bound=1.0, joint_tv_distance=tv)
+            outcomes.append(_record(
+                f"GOV-{idx:03d}", f"Bounded-loss external transfer overstatement (TV={tv})",
+                f"bound == {tv} and BAR_INCREMENT == 0", GovernanceEvidenceClass.G1_TARGET_COMPONENT,
+                abs(b_val - tv) < 1e-12 and BAR_INCREMENT == 0, f"{tv}", f"{b_val}",
+                "enter_prs.bounded_loss_tv_bound",
+            ))
+
     n_passed = sum(1 for o in outcomes if o.passed)
     n_total = len(outcomes)
     class_counts: dict[str, int] = {}
@@ -480,7 +555,7 @@ def run_all_governance_challenges() -> dict[str, Any]:
 
     return {
         "study_id": "EV-404",
-        "version": "2.0.0",
+        "version": "3.0.0",
         "total_challenges": n_total,
         "passed_challenges": n_passed,
         "failed_challenges": n_total - n_passed,

@@ -1,0 +1,13 @@
+{
+  "digests": {
+    "acceptance_thresholds.toml": "feb0d4433248eebfaee23f2736b4a532192013a17b77c9f17c6cb126a32790b8",
+    "cohort_dependencies.toml": "7d8d222edd331f6d6d51e6543dda68b2a20ba3ee3abedcd2eb9fae8cb6c0f3e0",
+    "experiments.toml": "86e53d79033f892dc55cb758d88860b687d21d05a664f9d6666cca743ad2e05f",
+    "external_datasets.toml": "970f03afed038610d572cdedb66fcaaab6b50b53914812f4c57a1667f19dc49d",
+    "external_gates.toml": "367e8fafb45c3d24a08ff2e31ad232defa46552366588c43efafc7cd18db6239"
+  },
+  "frozen_at_utc": "2026-12-19T06:39:24.340800+00:00",
+  "programme": "ENTER-VALIDATE",
+  "status": "FROZEN",
+  "version": "3.0.0"
+}

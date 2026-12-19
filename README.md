@@ -1,4 +1,4 @@
-# ENTER-VALIDATE 2.0
+# ENTER-VALIDATE 3.0
 
 Independent, executable, evidence-driven public-data scientific validation platform for [`cheungngo/enter-genomics`](https://github.com/cheungngo/enter-genomics).
 
@@ -16,7 +16,7 @@ Independent, executable, evidence-driven public-data scientific validation platf
 
 Outcomes across `V1`–`V5` are never collapsed into a single benchmark score.
 
-## What's new in ENTER-VALIDATE 2.0
+## What's new in ENTER-VALIDATE 3.0
 
 - **Evidence-driven gate evaluation (Phase I):** Removed all hard-coded scientific completion Booleans from `tools/validation/evaluate_results.py`. Every `VAL-01`–`VAL-16` gate derives strictly from independently re-verified `EvidenceBundle`s (`src/enter_validate/evidence/`) carrying 17-field `EvidenceRecord`s (schema v2.0), `ExecutionWitness`es, SHA-256 artifact hashes, and cascading upstream dependency invalidation.
 - **Explicit 10-state Validation State Machine & 9-value `ClaimVerdict` vocabulary:** Separates `PASSED`, `FAILED`, `INCONCLUSIVE`, `BLOCKED_DATA`, `BLOCKED_CAPABILITY`, `BLOCKED_COMPARATOR`, `INVALID_EVIDENCE`, `EXECUTION_ERROR`, `NOT_STARTED`, and `NOT_APPLICABLE`. Infrastructure readiness is strictly separated from scientific validation.
@@ -75,3 +75,13 @@ enter-validate release-audit
 - `tests/` — Core validation suite (`tests/test_enter_validate.py`) and Phase X meta-validation suite (`tests/meta_validation/test_meta_validation.py`).
 - `docs/research/validate/` — Complete protocol, v2.0 architecture, statistical analysis plan, dataset eligibility, evidence hierarchy, meta-validation, CLI reference, limitations, and publication policy.
 - `.github/workflows/` — 11 separated CI workflows for unit tests, `python -O`, schema validation, registry integrity, evidence integrity, governance, comparator contracts, regression, empirical validation, offline reproduction, and release audit.
+
+
+## ENTER-VALIDATE 3.0 External Validation Programme
+
+Version `3.0.0` extends the 20 core studies (`EV-101`–`EV-404`) with **40 preregistered external validation experiments (`EXT-101`–`EXT-805`)** across 8 programmes (A–H), **12 external release gates (`EXT-G01`–`EXT-G12`)**, **60 mandatory governance challenges (`GOV-001`–`GOV-060`)**, **15 cohort-lineage dependency families (`F01`–`F15`)**, an expanded **external dataset inventory (`D11`–`D30`)**, and **Phase 1 `INV-023`** mandatory gate-applicability enforcement.
+
+- **Pre-executed Colab notebook**: `notebooks/enter_validate_3_0_external_validation.ipynb`
+- **Live verified execution report**: `reports/enter_validate_3_0_execution_report.json`
+- **External validation documentation**: `docs/research/external/external_validation_v3.md`
+- **Live baseline status**: **22/40 `PASSED`** (`E1`/`E2` scope), **13/40 `BLOCKED_DATA`** (multi-GB cohorts / locked blood holdout `EXT-602` / Arm D `P3`), **2/40 `INCONCLUSIVE`** (multi-OS / release reproduction), **3/40 `NOT_STARTED`** (two-team human adjudication `EXT-205`, `EXT-303`, `EXT-803`); **10/12** external release gates passed; **60/60** governance challenges passed; **12/12 (100%)** validator error-detection families passed with **0%** false-alarm rate.

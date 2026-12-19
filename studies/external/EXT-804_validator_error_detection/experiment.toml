@@ -1,0 +1,20 @@
+[experiment]
+id = "EXT-804"
+name = "Validator error-detection experiments (12 families)"
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+programme_letter = "H"
+validation_level = "E1"
+parent_studies = ["EV-404", "EV-700"]
+dimensions = ["V5"]
+
+[evidence]
+public_only = true
+controlled_access_allowed = false
+application_dependent_allowed = false
+synthetic_genomic_data_allowed = false
+
+[execution]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+bar_increment = 0

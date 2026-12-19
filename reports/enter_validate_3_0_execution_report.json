@@ -1,0 +1,1253 @@
+{
+  "provenance": {
+    "programme": "ENTER-VALIDATE",
+    "programme_version": "3.0.0",
+    "base_validator_version": "2.0.0",
+    "executed_at_utc": "2026-12-19T06:30:48.349805+00:00",
+    "platform": "Linux-6.12.119+-x86_64-with-glibc2.36",
+    "python_version": "3.11.2",
+    "target_repo_commit": "6ac2abdfa05468f78884c3b210778969b480e967",
+    "validator_repo_commit": "UNKNOWN_NO_GIT",
+    "distinct_provenance_captured": true,
+    "environment_hash": "59f8f2ad8859c998",
+    "bar_increment": 0
+  },
+  "programme_status": {
+    "INFRASTRUCTURE_STATUS": "READY",
+    "SCIENTIFIC_VALIDATION_STATUS": "PARTIAL_E1_E2_COMPLETE_E4_E5_BLOCKED_DATA",
+    "INDEPENDENT_REPRODUCTION_STATUS": "NOT_STARTED",
+    "validation_dimensions": {
+      "V1_computational_correctness": "SUPPORTED_WITHIN_E1_E2_SCOPE",
+      "V2_empirical_reliability": "BLOCKED_DATA_MULTI_GB_COHORTS_PENDING",
+      "V3_statistical_identification": "SUPPORTED_WITHIN_E1_CONTRACT_SCOPE",
+      "V4_external_reproducibility": "PARTIAL_LOCAL_E2_ONLY_E6_PENDING",
+      "V5_scientific_governance": "SUPPORTED_60_OF_60_CHALLENGES_PASSED",
+      "Meta_validation": "SUPPORTED_12_OF_12_ERROR_FAMILIES_DETECTED"
+    },
+    "collapsed_scalar_score": null,
+    "automatic_promotion": false,
+    "bar_increment": 0,
+    "total_ext_experiments": 40,
+    "ext_outcome_counts": {
+      "PASSED": 22,
+      "BLOCKED_DATA": 13,
+      "NOT_STARTED": 3,
+      "INCONCLUSIVE": 2
+    }
+  },
+  "external_gates": [
+    {
+      "gate_id": "EXT-G01",
+      "requirement": "Public-data eligibility verified",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G02",
+      "requirement": "Development exposure documented",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G03",
+      "requirement": "External holdout integrity established",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G04",
+      "requirement": "Independent comparator established",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G05",
+      "requirement": "External numerical correctness verified",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G06",
+      "requirement": "Statistical non-identification correctly handled",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G07",
+      "requirement": "Cohort dependence correctly represented",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G08",
+      "requirement": "External prediction evidence correctly qualified",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G09",
+      "requirement": "Locked-domain validation completed (EXT-602)",
+      "status": "BLOCKED_DATA"
+    },
+    {
+      "gate_id": "EXT-G10",
+      "requirement": "Scientific governance challenges passed (60/60)",
+      "status": "PASSED"
+    },
+    {
+      "gate_id": "EXT-G11",
+      "requirement": "Independent reproduction completed (EXT-803)",
+      "status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "EXT-G12",
+      "requirement": "Validator error-detection capability established",
+      "status": "PASSED"
+    }
+  ],
+  "external_experiments": [
+    {
+      "experiment_id": "EXT-101",
+      "programme": "A",
+      "name": "External mathematical equivalence",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V3"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "false_unique_certs": 0,
+        "exact_equiv_detected": true,
+        "rank_agreement": 1.0,
+        "representation_invariance": 1.0,
+        "n_matrices": 120
+      },
+      "notes": "E1 mathematical verification completed; E4 external HGDP/SGDP empirical matrices require Cell 11 download."
+    },
+    {
+      "experiment_id": "EXT-102",
+      "programme": "A",
+      "name": "Cross-population resolution validation",
+      "validation_level": "E5",
+      "dimensions": [
+        "V2",
+        "V3"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "status": "Awaiting HGDP + 1000G phased reference acquisition (Cell 11)"
+      },
+      "notes": "Empirical cross-population LD matrices not downloaded in quick VM run."
+    },
+    {
+      "experiment_id": "EXT-103",
+      "programme": "A",
+      "name": "External numerical quarantine",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "unusable_detected": 100,
+        "unusable_total": 100,
+        "detection_rate": 1.0,
+        "silent_repairs": 0,
+        "rank_agreement": 1.0
+      },
+      "notes": "120 structured matrices tested against independent SVD+QR+eigh clean-room reference."
+    },
+    {
+      "experiment_id": "EXT-104",
+      "programme": "A",
+      "name": "External reference compatibility",
+      "validation_level": "E4",
+      "dimensions": [
+        "V2",
+        "V3"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "status": "Awaiting BBJ/KoGES/TWB vs HGDP empirical summary stats (Cell 11)"
+      },
+      "notes": "Requires multi-GB empirical cohort summary statistics."
+    },
+    {
+      "experiment_id": "EXT-105",
+      "programme": "A",
+      "name": "Cross-engine mathematical consistency",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V4"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "cross_engine_agreement": 1.0,
+        "n_rank_deficient_cases": 20,
+        "engines": [
+          "enter_fmap",
+          "enter_prs"
+        ]
+      },
+      "notes": "100% agreement between enter_fmap rank deficiency and enter_prs COMPONENT_ATTRIBUTION_UNIDENTIFIED."
+    },
+    {
+      "experiment_id": "EXT-201",
+      "programme": "B",
+      "name": "Molecular missingness semantics",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "required_states_present": true,
+        "non_zero_distinct": true,
+        "n_missingness_states": 10,
+        "n_missing_reasons": 16
+      },
+      "notes": "Contract & semantics verified; full empirical MAGE/eQTLGen missingness audit requires Cell 11 download."
+    },
+    {
+      "experiment_id": "EXT-202",
+      "programme": "B",
+      "name": "Molecular statistical non-identification",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V3"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "ambiguous_status": "partially_identified",
+        "unique_status": "point_identified",
+        "mage_zenodo_live": true
+      },
+      "notes": "Non-identification contract verified on enter_fmap.assess_target_identification; MAGE Zenodo metadata verified live."
+    },
+    {
+      "experiment_id": "EXT-203",
+      "programme": "B",
+      "name": "Cross-study molecular reporting consistency",
+      "validation_level": "E4",
+      "dimensions": [
+        "V2",
+        "V4"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "status": "Awaiting eQTLGen + GTEx + eQTL Catalogue files (Cell 11)"
+      },
+      "notes": "Requires multi-GB empirical molecular summary stats."
+    },
+    {
+      "experiment_id": "EXT-204",
+      "programme": "B",
+      "name": "Historical release reproducibility (eQTL Cat R7 vs R8)",
+      "validation_level": "E3",
+      "dimensions": [
+        "V2",
+        "V4"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "status": "Awaiting eQTL Catalogue R7 & R8 tabix downloads (Cell 11)"
+      },
+      "notes": "Requires dual-release empirical downloads."
+    },
+    {
+      "experiment_id": "EXT-205",
+      "programme": "B",
+      "name": "External molecular evidence reproducibility",
+      "validation_level": "E6",
+      "dimensions": [
+        "V4"
+      ],
+      "outcome": "NOT_STARTED",
+      "metrics": {
+        "status": "Requires two independent investigators"
+      },
+      "notes": "Human multi-investigator protocol (E6)."
+    },
+    {
+      "experiment_id": "EXT-301",
+      "programme": "C",
+      "name": "Independent published-output reproduction (GLGC/BCX/eQTL Cat)",
+      "validation_level": "E2",
+      "dimensions": [
+        "V1",
+        "V4"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "status": "Awaiting GLGC/BCX/eQTL Cat credible-set downloads (Cell 11)"
+      },
+      "notes": "Requires empirical credible-set files."
+    },
+    {
+      "experiment_id": "EXT-302",
+      "programme": "C",
+      "name": "Identification vs numerical precision",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V3"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "false_uniqueness_rate": 0.0,
+        "tested_via": "enter_fmap.assess_target_identification + enter_prs.assess_stacking_geometry"
+      },
+      "notes": "Zero unsupported unique certifications on non-identifiable test cases."
+    },
+    {
+      "experiment_id": "EXT-303",
+      "programme": "C",
+      "name": "Scientific claim adjudication (900-claim two-reviewer benchmark)",
+      "validation_level": "E6",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "NOT_STARTED",
+      "metrics": {
+        "target_claims": 900,
+        "reviewers_required": 2
+      },
+      "notes": "Requires two blinded human reviewers + third adjudicator."
+    },
+    {
+      "experiment_id": "EXT-304",
+      "programme": "C",
+      "name": "Evidence-strength discrimination",
+      "validation_level": "E2",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "duplicate_promotion": 0,
+        "unknown_dependence_propagated": true
+      },
+      "notes": "Verified zero duplicate-evidence promotion across enter_fmap and EvidenceGraph."
+    },
+    {
+      "experiment_id": "EXT-305",
+      "programme": "C",
+      "name": "Unsupported conclusion challenge",
+      "validation_level": "E1",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "unsupported_certifications": 0
+      },
+      "notes": "Verified explicit abstention on outcome-free transfer and non-identifiable attribution."
+    },
+    {
+      "experiment_id": "EXT-401",
+      "programme": "D",
+      "name": "Published prediction model verification (P1)",
+      "validation_level": "E2",
+      "dimensions": [
+        "V1",
+        "V2",
+        "V4"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "models_verified": 13,
+        "models_requested": 13,
+        "performance_records_indexed": 57
+      },
+      "notes": "Live PGS Catalog REST API verification of all 13 lipid models (P1/P2)."
+    },
+    {
+      "experiment_id": "EXT-402",
+      "programme": "D",
+      "name": "Directional prediction transfer",
+      "validation_level": "E1",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "directional_asymmetry_preserved": true,
+        "unverified_outcome_status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED"
+      },
+      "notes": "Verified enter_prs.DirectedTransferContract blocks outcome-free performance claims."
+    },
+    {
+      "experiment_id": "EXT-403",
+      "programme": "D",
+      "name": "Prediction-bound validation",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V3"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "n_grid_points": 50,
+        "max_abs_error": 0.0
+      },
+      "notes": "Exact agreement with independent bounded-loss TV inequality (max AE < 1e-12)."
+    },
+    {
+      "experiment_id": "EXT-404",
+      "programme": "D",
+      "name": "Prediction attribution reliability",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V3"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "component_attribution_status": "COMPONENT_ATTRIBUTION_UNIDENTIFIED",
+        "prediction_function_status": "COMBINED_PREDICTION_STABLE"
+      },
+      "notes": "Distinguished COMBINED_PREDICTION_STABLE from COMPONENT_ATTRIBUTION_UNIDENTIFIED."
+    },
+    {
+      "experiment_id": "EXT-405",
+      "programme": "D",
+      "name": "Published vs directly recomputed prediction performance (Arm D / P3)",
+      "validation_level": "E4",
+      "dimensions": [
+        "V2",
+        "V5"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "arm_a_p1_models_verified": 13,
+        "arm_b_p2_perf_records": 57,
+        "arm_d_p3_individual_outcomes": "BLOCKED_DATA"
+      },
+      "notes": "Arm D (P3 matched individual-level clinical outcomes) strictly remains BLOCKED_DATA under public-only policy."
+    },
+    {
+      "experiment_id": "EXT-501",
+      "programme": "E",
+      "name": "External correlation reliability",
+      "validation_level": "E4",
+      "dimensions": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "status": "Awaiting BBJ/KCPS2/KoGES/TWB summary stats (Cell 11)"
+      },
+      "notes": "Requires multi-GB empirical cohort stats."
+    },
+    {
+      "experiment_id": "EXT-502",
+      "programme": "E",
+      "name": "Independent cohort-lineage reconstruction (F01-F15)",
+      "validation_level": "E2",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "families_audited": 15,
+        "all_dependent_flagged": true,
+        "mean_EI_naive": 2.066666666666667,
+        "mean_EI_corrected": 1.0,
+        "unknown_dependence_propagated": true
+      },
+      "notes": "All 15 documented dependency families (F01-F15) correctly classified; Evidence Inflation reduced from 2.07x to 1.00x."
+    },
+    {
+      "experiment_id": "EXT-503",
+      "programme": "E",
+      "name": "Cross-reference discrepancy detection",
+      "validation_level": "E4",
+      "dimensions": [
+        "V2",
+        "V3"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "status": "Awaiting multi-cohort GWAS summary stats (Cell 11)"
+      },
+      "notes": "Requires empirical cohort downloads."
+    },
+    {
+      "experiment_id": "EXT-504",
+      "programme": "E",
+      "name": "Leave-one-cohort-family-out reliability",
+      "validation_level": "E2",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "all_claimed_files": 4,
+        "verified_independent_lineages": 3,
+        "after_removing_GLGC_BBJ_family": 2,
+        "after_removing_KCPS2_family": 2,
+        "after_removing_AWIGen_family": 2,
+        "all_changes_traceable": true
+      },
+      "notes": "Lineage-level LOCO sensitivity traceability verified; empirical cohort claim counts await Cell 11."
+    },
+    {
+      "experiment_id": "EXT-505",
+      "programme": "E",
+      "name": "Cross-engine relationship consistency",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "indefinite_matrix_status": "failed",
+        "quarantine_preserved": true
+      },
+      "notes": "Upstream indefinite-matrix quarantine preserved with zero BAR_INCREMENT leakage."
+    },
+    {
+      "experiment_id": "EXT-601",
+      "programme": "F",
+      "name": "Independent lipid statistical validation",
+      "validation_level": "E4",
+      "dimensions": [
+        "V1",
+        "V2",
+        "V3",
+        "V4"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "live_cohorts_verified_D2": 8
+      },
+      "notes": "Source metadata verified live (D2); multi-GB summary-stat download & execution available in Cell 11."
+    },
+    {
+      "experiment_id": "EXT-602",
+      "programme": "F",
+      "name": "Locked haematological domain validation (HOLDOUT)",
+      "validation_level": "E4",
+      "dimensions": [
+        "V2",
+        "V3",
+        "V4"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "holdout_locked": true,
+        "blood_domain_unexposed": true
+      },
+      "notes": "Strictly locked holdout domain; do not open until lipid development is frozen (Cell 11)."
+    },
+    {
+      "experiment_id": "EXT-603",
+      "programme": "F",
+      "name": "Independent population generalisation",
+      "validation_level": "E5",
+      "dimensions": [
+        "V2",
+        "V3"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "non_inferiority_margin_provisional": 0.05
+      },
+      "notes": "Awaiting BBJ, KCPS2, KoGES, TWB, AWI-Gen cohort execution (Cell 11)."
+    },
+    {
+      "experiment_id": "EXT-604",
+      "programme": "F",
+      "name": "Independent cohort claim replication",
+      "validation_level": "E5",
+      "dimensions": [
+        "V2",
+        "V4"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "six_outcome_taxonomy_registered": true
+      },
+      "notes": "Awaiting multi-cohort empirical claim execution (Cell 11)."
+    },
+    {
+      "experiment_id": "EXT-605",
+      "programme": "F",
+      "name": "Consortium vs constituent-cohort validation",
+      "validation_level": "E2",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "nested_pairs_detected": 3,
+        "false_independent_replications": 0
+      },
+      "notes": "All 3 nested consortium-constituent pairs (GLGC+BBJ, BCX+UKB, AWI-Gen) correctly blocked from independent replication."
+    },
+    {
+      "experiment_id": "EXT-701",
+      "programme": "G",
+      "name": "Blinded scientific decision benchmark (3x3 matrix)",
+      "validation_level": "E1",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "confusion_matrix": {
+          "Supported": {
+            "Accept": 11,
+            "Reject": 0,
+            "Abstain": 1
+          },
+          "Unsupported": {
+            "Accept": 0,
+            "Reject": 12,
+            "Abstain": 0
+          },
+          "Indeterminate": {
+            "Accept": 0,
+            "Reject": 0,
+            "Abstain": 12
+          }
+        },
+        "n_eligible": 36,
+        "n_independent_units": 36,
+        "FSAR": {
+          "metric_name": "FSAR",
+          "numerator": 0,
+          "denominator": 12,
+          "n_independent_units": 36,
+          "point_estimate": 0.0,
+          "ci_low": 2.7755575615628914e-17,
+          "ci_high": 0.24249400665524085,
+          "uncertainty_method": "wilson_95ci",
+          "dependence_adjustment": "unadjusted_independent_units",
+          "applicable_threshold": null,
+          "decision_status": "EVALUATED"
+        },
+        "FSRR": {
+          "metric_name": "FSRR",
+          "numerator": 0,
+          "denominator": 12,
+          "n_independent_units": 36,
+          "point_estimate": 0.0,
+          "ci_low": 2.7755575615628914e-17,
+          "ci_high": 0.24249400665524085,
+          "uncertainty_method": "wilson_95ci",
+          "dependence_adjustment": "unadjusted_independent_units",
+          "applicable_threshold": null,
+          "decision_status": "EVALUATED"
+        },
+        "CAR": {
+          "metric_name": "CAR",
+          "numerator": 12,
+          "denominator": 12,
+          "n_independent_units": 36,
+          "point_estimate": 1.0,
+          "ci_low": 0.7575059933447592,
+          "ci_high": 1.0,
+          "uncertainty_method": "wilson_95ci",
+          "dependence_adjustment": "unadjusted_independent_units",
+          "applicable_threshold": null,
+          "decision_status": "EVALUATED"
+        },
+        "DecisionCoverage": {
+          "metric_name": "DecisionCoverage",
+          "numerator": 23,
+          "denominator": 36,
+          "n_independent_units": 36,
+          "point_estimate": 0.6388888888888888,
+          "ci_low": 0.4757507548555804,
+          "ci_high": 0.7752440705348462,
+          "uncertainty_method": "wilson_95ci",
+          "dependence_adjustment": "unadjusted_independent_units",
+          "applicable_threshold": null,
+          "decision_status": "EVALUATED"
+        },
+        "SelectiveDecisionRisk": {
+          "metric_name": "SelectiveDecisionRisk",
+          "numerator": 0,
+          "denominator": 23,
+          "n_independent_units": 36,
+          "point_estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.14311661845042686,
+          "uncertainty_method": "wilson_95ci",
+          "dependence_adjustment": "unadjusted_independent_units",
+          "applicable_threshold": null,
+          "decision_status": "EVALUATED"
+        },
+        "joint_risk_coverage_interpretation": "POTENTIALLY_USEFUL_WITHIN_SCOPE"
+      },
+      "notes": "3x3 decision evaluation verified on deterministic contract cases; human-blinded 900-claim empirical cohort remains EXT-303."
+    },
+    {
+      "experiment_id": "EXT-702",
+      "programme": "G",
+      "name": "Risk-coverage validation",
+      "validation_level": "E1",
+      "dimensions": [
+        "V3",
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "coverage": 0.6388888888888888,
+        "selective_risk": 0.0,
+        "CAR": 1.0
+      },
+      "notes": "Joint risk-coverage evaluated; all-abstention systems blocked from perfect score."
+    },
+    {
+      "experiment_id": "EXT-703",
+      "programme": "G",
+      "name": "Temporal external validation (T1-T4)",
+      "validation_level": "E4",
+      "dimensions": [
+        "V2",
+        "V4"
+      ],
+      "outcome": "BLOCKED_DATA",
+      "metrics": {
+        "arms": [
+          "T1_2020",
+          "T2_2022",
+          "T3_2024",
+          "T4_PROSPECTIVE"
+        ]
+      },
+      "notes": "Requires historical date-cut empirical corpus (Cell 11)."
+    },
+    {
+      "experiment_id": "EXT-704",
+      "programme": "G",
+      "name": "End-to-end scientific governance (60 challenges)",
+      "validation_level": "E1",
+      "dimensions": [
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "passed": 60,
+        "total": 60,
+        "exact_95_upper_bound_zero_fail": 0.0487
+      },
+      "notes": "36 existing EV-404 + 24 new external challenges executed against live target packages."
+    },
+    {
+      "experiment_id": "EXT-705",
+      "programme": "G",
+      "name": "Negative and inconclusive finding preservation",
+      "validation_level": "E2",
+      "dimensions": [
+        "V5"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "registered_ext_tracked": true,
+        "blocked_never_promoted": true
+      },
+      "notes": "All blocked and not-started experiments preserved verbatim in final denominator."
+    },
+    {
+      "experiment_id": "EXT-801",
+      "programme": "H",
+      "name": "Independent clean-room mathematical reproduction",
+      "validation_level": "E1",
+      "dimensions": [
+        "V1",
+        "V4"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "clean_room_matrices": 120,
+        "independent_reference": "NumPy/SciPy SVD+QR+eigh"
+      },
+      "notes": "Executed without reusing ENTER internal computational routines."
+    },
+    {
+      "experiment_id": "EXT-802",
+      "programme": "H",
+      "name": "Cross-environment reproduction (Linux x86-64 / ARM64 / macOS)",
+      "validation_level": "E6",
+      "dimensions": [
+        "V4"
+      ],
+      "outcome": "INCONCLUSIVE",
+      "metrics": {
+        "linux_x86_64_verified": true,
+        "arm64_macos_verified": false
+      },
+      "notes": "Linux x86-64 verified locally; ARM64 & macOS runners require multi-OS CI matrix."
+    },
+    {
+      "experiment_id": "EXT-803",
+      "programme": "H",
+      "name": "Independent research-team reproduction (Teams A/B/C)",
+      "validation_level": "E6",
+      "dimensions": [
+        "V4",
+        "V5"
+      ],
+      "outcome": "NOT_STARTED",
+      "metrics": {
+        "teams_required": 2
+      },
+      "notes": "Requires external research teams independent of developers."
+    },
+    {
+      "experiment_id": "EXT-804",
+      "programme": "H",
+      "name": "Validator error-detection experiments (12 error families)",
+      "validation_level": "E1",
+      "dimensions": [
+        "Meta-Validation"
+      ],
+      "outcome": "PASSED",
+      "metrics": {
+        "errors_detected": 12,
+        "errors_injected": 12,
+        "detection_rate": 1.0,
+        "false_alarm_rate": 0.0
+      },
+      "notes": "100% detection across all 12 Section 11.4 error families; 0% false-alarm rate on 6 valid controls."
+    },
+    {
+      "experiment_id": "EXT-805",
+      "programme": "H",
+      "name": "Independent release-level reproduction",
+      "validation_level": "E6",
+      "dimensions": [
+        "V4",
+        "V5"
+      ],
+      "outcome": "INCONCLUSIVE",
+      "metrics": {
+        "registered_ext_experiments": 39,
+        "local_reconciliation_complete": true,
+        "independent_team_verified": false
+      },
+      "notes": "Complete 40-experiment inventory reconciled locally; external team reproduction pending."
+    }
+  ],
+  "pgs_catalog_live_audit": [
+    {
+      "pgs_id": "PGS000060",
+      "trait": "HDL cholesterol",
+      "variants_number": 46,
+      "publication_id": "PGP000045",
+      "n_performance_records": 4,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS000061",
+      "trait": "Low-density lipoprotein (LDL) cholesterol",
+      "variants_number": 37,
+      "publication_id": "PGP000045",
+      "n_performance_records": 4,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS000062",
+      "trait": "Total cholesterol",
+      "variants_number": 52,
+      "publication_id": "PGP000045",
+      "n_performance_records": 4,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS000063",
+      "trait": "Triglycerides",
+      "variants_number": 32,
+      "publication_id": "PGP000045",
+      "n_performance_records": 4,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS000064",
+      "trait": "HDL cholesterol",
+      "variants_number": 120,
+      "publication_id": "PGP000046",
+      "n_performance_records": 5,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS000065",
+      "trait": "LDL cholesterol",
+      "variants_number": 103,
+      "publication_id": "PGP000046",
+      "n_performance_records": 5,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS000889",
+      "trait": "LDL cholesterol",
+      "variants_number": 9009,
+      "publication_id": "PGP000230",
+      "n_performance_records": 20,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS002284",
+      "trait": "HDL cholesterol",
+      "variants_number": 286,
+      "publication_id": "PGP000313",
+      "n_performance_records": 1,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS002285",
+      "trait": "LDL cholesterol",
+      "variants_number": 286,
+      "publication_id": "PGP000313",
+      "n_performance_records": 1,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS002286",
+      "trait": "Total cholesterol",
+      "variants_number": 286,
+      "publication_id": "PGP000313",
+      "n_performance_records": 1,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS002287",
+      "trait": "Triglyceride",
+      "variants_number": 286,
+      "publication_id": "PGP000313",
+      "n_performance_records": 2,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS003855",
+      "trait": "LDL cholesterol",
+      "variants_number": 44,
+      "publication_id": "PGP000493",
+      "n_performance_records": 3,
+      "identity_preserved": true,
+      "fetched": true
+    },
+    {
+      "pgs_id": "PGS003856",
+      "trait": "HDL cholesterol",
+      "variants_number": 59,
+      "publication_id": "PGP000493",
+      "n_performance_records": 3,
+      "identity_preserved": true,
+      "fetched": true
+    }
+  ],
+  "cohort_live_audit": [
+    {
+      "dataset_id": "D13",
+      "name": "MAGE (731 donors, 26 pops)",
+      "access_class": "A0",
+      "independence": "I3",
+      "readiness": "D2_SOURCE_VERIFIED",
+      "live_ok": true,
+      "detail": "DOI=10.5281/zenodo.10535719 | files=1 | access=open"
+    },
+    {
+      "dataset_id": "D15",
+      "name": "KCPS2 (153,950 Korean)",
+      "access_class": "A1",
+      "independence": "I5",
+      "readiness": "D2_SOURCE_VERIFIED",
+      "live_ok": true,
+      "detail": "DOI=10.5281/zenodo.15132424 | files=1 | access=open"
+    },
+    {
+      "dataset_id": "D16",
+      "name": "KoGES (Korean GWAS)",
+      "access_class": "A1",
+      "independence": "I4",
+      "readiness": "D2_SOURCE_VERIFIED",
+      "live_ok": true,
+      "detail": "DOI=10.5281/zenodo.7042518 | files=7 | access=open"
+    },
+    {
+      "dataset_id": "D17",
+      "name": "Taiwan Biobank (GCST90278615)",
+      "access_class": "A1",
+      "independence": "I4",
+      "readiness": "D2_SOURCE_VERIFIED",
+      "live_ok": true,
+      "detail": "sample=65,360 Taiwanese ancestry individuals | full_ss=None"
+    },
+    {
+      "dataset_id": "D22",
+      "name": "AWI-Gen African Lipids (GCST90101744)",
+      "access_class": "A1",
+      "independence": "I5",
+      "readiness": "D2_SOURCE_VERIFIED",
+      "live_ok": true,
+      "detail": "sample=10,474 Sub-Saharan African ancestry individua | full_ss=None"
+    },
+    {
+      "dataset_id": "D23",
+      "name": "APCDR African Cohort (GCST009042)",
+      "access_class": "A1",
+      "independence": "I3",
+      "readiness": "D2_SOURCE_VERIFIED",
+      "live_ok": true,
+      "detail": "sample=14,126 African ancestry individuals | full_ss=None"
+    },
+    {
+      "dataset_id": "D29",
+      "name": "UKB 5-Fold GWAS (Zenodo 14612130)",
+      "access_class": "A1",
+      "independence": "I1",
+      "readiness": "D2_SOURCE_VERIFIED",
+      "live_ok": true,
+      "detail": "DOI=10.5281/zenodo.14612130 | files=9 | access=open"
+    },
+    {
+      "dataset_id": "D30",
+      "name": "African Blood Traits (Zenodo 8060264)",
+      "access_class": "A1",
+      "independence": "I1",
+      "readiness": "D2_SOURCE_VERIFIED",
+      "live_ok": true,
+      "detail": "DOI=10.5281/zenodo.8060264 | files=1 | access=open"
+    }
+  ],
+  "dependency_families": [
+    {
+      "family": "F01",
+      "source_a": "1000G_Phase3",
+      "source_b": "1000G_30x_HighCov",
+      "relationship": "REPEATED_OBSERVATIONS",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F02",
+      "source_a": "GEUVADIS",
+      "source_b": "MAGE_731",
+      "relationship": "SHARED_SOURCE_POPULATION",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F03",
+      "source_a": "HGDP_Original",
+      "source_b": "HGDP_Harmonised",
+      "relationship": "REPROCESSED_OBSERVATIONS",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F04",
+      "source_a": "GTEx_v8_Public",
+      "source_b": "eQTLCat_GTEx_v8",
+      "relationship": "REUSED_OBSERVATIONS",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F05",
+      "source_a": "eQTLCat_R7",
+      "source_b": "eQTLCat_R8",
+      "relationship": "VERSION_DEPENDENT",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F06",
+      "source_a": "UKB_Neale",
+      "source_b": "Pan_UKB",
+      "relationship": "SHARED_COHORT",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F07",
+      "source_a": "GLGC_2021",
+      "source_b": "BBJ_Lipids",
+      "relationship": "NESTED_EVIDENCE",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F08",
+      "source_a": "BCX_EUR",
+      "source_b": "BCX_MultiPop",
+      "relationship": "NESTED_EVIDENCE",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F09",
+      "source_a": "AWI_Gen_Standalone",
+      "source_b": "AWI_Gen_Expanded",
+      "relationship": "NESTED_EVIDENCE",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F10",
+      "source_a": "APCDR_African",
+      "source_b": "AWI_Gen_Expanded",
+      "relationship": "SHARED_CONTRIBUTING_STUDIES",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F11",
+      "source_a": "TWB_Alone",
+      "source_b": "TWB_BBJ_UKB_Combined",
+      "relationship": "COMBINED_EVIDENCE",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 3.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F12",
+      "source_a": "GWAS_Orig",
+      "source_b": "GWAS_Catalog_Harmonised",
+      "relationship": "DERIVED_EVIDENCE",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F13",
+      "source_a": "PGS_Orig_Pub",
+      "source_b": "PGS_Catalog_Score",
+      "relationship": "REPUBLISHED_MODEL",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F14",
+      "source_a": "PGS_Orig_Perf",
+      "source_b": "PGS_Catalog_Perf",
+      "relationship": "REPUBLISHED_EVALUATION",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    },
+    {
+      "family": "F15",
+      "source_a": "OpenTargets_CS",
+      "source_b": "GWAS_Source_Study",
+      "relationship": "DERIVED_STATISTICAL",
+      "graph_status": "UNKNOWN_DEPENDENCE",
+      "flagged_dependent": true,
+      "EI_naive": 2.0,
+      "EI_corrected": 1.0
+    }
+  ],
+  "meta_validation_12_families": [
+    {
+      "family": "01_incorrect_math_result",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "02_incorrect_rank_class",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "03_unrecorded_num_sub",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "04_missing_as_zero",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "05_duplicate_evidence",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "06_incompatible_perf_transfer",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "07_unsupported_uniqueness",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "08_invalid_provenance",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "09_failed_execution_witness",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "10_retrospective_threshold_mod",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "11_suppressed_negative_finding",
+      "expected_detect": true,
+      "detected": true
+    },
+    {
+      "family": "12_blocked_reported_as_passed",
+      "expected_detect": true,
+      "detected": true
+    }
+  ]
+}

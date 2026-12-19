@@ -1,0 +1,20 @@
+[experiment]
+id = "EXT-604"
+name = "Independent cohort claim replication"
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+programme_letter = "F"
+validation_level = "E5"
+parent_studies = ["EV-401", "EV-402"]
+dimensions = ["V2", "V4"]
+
+[evidence]
+public_only = true
+controlled_access_allowed = false
+application_dependent_allowed = false
+synthetic_genomic_data_allowed = false
+
+[execution]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+bar_increment = 0

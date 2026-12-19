@@ -1,0 +1,64 @@
+[meta]
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+total_gates = 12
+
+[[gates]]
+id = "EXT-G01"
+requirement = "Public-data eligibility verified"
+mandatory = true
+
+[[gates]]
+id = "EXT-G02"
+requirement = "Development exposure documented"
+mandatory = true
+
+[[gates]]
+id = "EXT-G03"
+requirement = "External holdout integrity established"
+mandatory = true
+
+[[gates]]
+id = "EXT-G04"
+requirement = "Independent comparator established"
+mandatory = true
+
+[[gates]]
+id = "EXT-G05"
+requirement = "External numerical correctness verified"
+mandatory = true
+
+[[gates]]
+id = "EXT-G06"
+requirement = "Statistical non-identification correctly handled"
+mandatory = true
+
+[[gates]]
+id = "EXT-G07"
+requirement = "Cohort dependence correctly represented"
+mandatory = true
+
+[[gates]]
+id = "EXT-G08"
+requirement = "External prediction evidence correctly qualified"
+mandatory = true
+
+[[gates]]
+id = "EXT-G09"
+requirement = "Locked-domain validation completed"
+mandatory = true
+
+[[gates]]
+id = "EXT-G10"
+requirement = "Scientific governance challenges passed (60/60)"
+mandatory = true
+
+[[gates]]
+id = "EXT-G11"
+requirement = "Independent reproduction completed"
+mandatory = true
+
+[[gates]]
+id = "EXT-G12"
+requirement = "Validator error-detection capability established"
+mandatory = true

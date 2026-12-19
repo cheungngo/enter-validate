@@ -159,3 +159,122 @@ PROFILE_COUNTS_AS_EMPIRICAL: dict[ExecutionProfile, bool] = {
     ExecutionProfile.LOCKED: True,
     ExecutionProfile.REPRODUCTION: True,
 }
+
+
+class ExecutionRole(str, Enum):
+    """ENTER-VALIDATE 3.0 Phase 1 execution witness roles."""
+
+    TARGET = "TARGET"
+    INDEPENDENT_REFERENCE = "INDEPENDENT_REFERENCE"
+    COMPARATOR = "COMPARATOR"
+    ENDPOINT_EVALUATOR = "ENDPOINT_EVALUATOR"
+    EVIDENCE_VERIFIER = "EVIDENCE_VERIFIER"
+    INDEPENDENT_REPRODUCTION = "INDEPENDENT_REPRODUCTION"
+
+
+class GateApplicability(str, Enum):
+    """ENTER-VALIDATE 3.0 Phase 1 INV-023 gate applicability model."""
+
+    REQUIRED = "REQUIRED"
+    CONDITIONAL = "CONDITIONAL"
+    NOT_APPLICABLE = "NOT_APPLICABLE"
+
+
+class ValidationLevel(str, Enum):
+    """ENTER-VALIDATE 3.0 six external validation types (E1-E6)."""
+
+    E1_MATHEMATICAL_VERIFICATION = "E1"
+    E2_COMPUTATIONAL_REPRODUCTION = "E2"
+    E3_PROCESSING_ROBUSTNESS = "E3"
+    E4_EXTERNAL_EMPIRICAL_VALIDATION = "E4"
+    E5_POPULATION_GENERALISATION = "E5"
+    E6_INDEPENDENT_SCIENTIFIC_REPRODUCTION = "E6"
+
+
+class ReproducibilityLevel(str, Enum):
+    """ENTER-VALIDATE 3.0 Phase 8 independent reproducibility levels (R0-R5)."""
+
+    R0_REPORT_INSPECTABLE = "R0"
+    R1_ARTIFACTS_VERIFIABLE = "R1"
+    R2_ORIGINAL_ENV_RERUN = "R2"
+    R3_CLEAN_ENV_RERUN = "R3"
+    R4_INDEPENDENT_OPERATOR = "R4"
+    R5_INDEPENDENT_EVIDENCE = "R5"
+
+
+class ImplementationMaturity(str, Enum):
+    """ENTER-VALIDATE 3.0 Phase 0 implementation maturity scale (M0-M7)."""
+
+    M0_DOCUMENTED = "M0"
+    M1_TARGET_EXISTS = "M1"
+    M2_EXECUTABLE_VIA_VALIDATOR = "M2"
+    M3_INDEPENDENT_MATH_DONE = "M3"
+    M4_EMPIRICAL_COMPARISON_DONE = "M4"
+    M5_LOCKED_EVALUATION_DONE = "M5"
+    M6_INDEPENDENT_REPRODUCTION_DONE = "M6"
+    M7_INDEPENDENT_REVIEW_DONE = "M7"
+
+
+class AccessClassification(str, Enum):
+    """ENTER-VALIDATE 3.0 dataset access classification (A0-A7)."""
+
+    A0_PUBLIC_EMPIRICAL = "A0"
+    A1_PUBLIC_SUMMARY_STATS = "A1"
+    A2_PUBLIC_AGGREGATE_RESULTS = "A2"
+    A3_REGISTRATION_REQUIRED = "A3"
+    A4_APPLICATION_REQUIRED = "A4"
+    A5_CONTROLLED_ACCESS = "A5"
+    A6_SYNTHETIC_OR_SIMULATED = "A6"
+    A7_UNESTABLISHED = "A7"
+
+
+class IndependenceClassification(str, Enum):
+    """ENTER-VALIDATE 3.0 dataset scientific independence classification (I0-I6)."""
+
+    I0_DUPLICATE = "I0"
+    I1_DIFFERENT_PROCESSING = "I1"
+    I2_INDEPENDENT_IMPLEMENTATION = "I2"
+    I3_PARTIALLY_OVERLAPPING = "I3"
+    I4_OVERLAP_UNRESOLVED = "I4"
+    I5_NON_OVERLAPPING_EXTERNAL = "I5"
+    I6_INDEPENDENT_COHORT_AND_TEAM = "I6"
+
+
+class DatasetReadinessLevel(str, Enum):
+    """ENTER-VALIDATE 3.0 Phase 4 dataset readiness levels (D0-D8)."""
+
+    D0_REGISTERED = "D0"
+    D1_ACCESS_CONFIRMED = "D1"
+    D2_SOURCE_VERSION_ESTABLISHED = "D2"
+    D3_ARTIFACT_ACQUIRED = "D3"
+    D4_INTEGRITY_VERIFIED = "D4"
+    D5_ENDPOINT_SUITABILITY_CONFIRMED = "D5"
+    D6_DEPENDENCE_ASSESSED = "D6"
+    D7_FROZEN_FOR_EVALUATION = "D7"
+    D8_USED_IN_COMPLETED_STUDY = "D8"
+
+
+class AcceptanceCategory(str, Enum):
+    """ENTER-VALIDATE 3.0 four acceptance categories (H0-H3)."""
+
+    H0_HARD_INVARIANT = "H0"
+    H1_NUMERICAL_EQUIVALENCE = "H1"
+    H2_EMPIRICAL_PERFORMANCE = "H2"
+    H3_DESCRIPTIVE_OUTCOME = "H3"
+
+
+class ExternalReleaseGateId(str, Enum):
+    """ENTER-VALIDATE 3.0 twelve external scientific release gates (EXT-G01..EXT-G12)."""
+
+    EXT_G01 = "EXT-G01"
+    EXT_G02 = "EXT-G02"
+    EXT_G03 = "EXT-G03"
+    EXT_G04 = "EXT-G04"
+    EXT_G05 = "EXT-G05"
+    EXT_G06 = "EXT-G06"
+    EXT_G07 = "EXT-G07"
+    EXT_G08 = "EXT-G08"
+    EXT_G09 = "EXT-G09"
+    EXT_G10 = "EXT-G10"
+    EXT_G11 = "EXT-G11"
+    EXT_G12 = "EXT-G12"

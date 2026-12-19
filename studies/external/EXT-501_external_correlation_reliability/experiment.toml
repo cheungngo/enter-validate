@@ -1,0 +1,20 @@
+[experiment]
+id = "EXT-501"
+name = "External correlation reliability"
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+programme_letter = "E"
+validation_level = "E4"
+parent_studies = ["EV-301"]
+dimensions = ["V1", "V2", "V3"]
+
+[evidence]
+public_only = true
+controlled_access_allowed = false
+application_dependent_allowed = false
+synthetic_genomic_data_allowed = false
+
+[execution]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+bar_increment = 0

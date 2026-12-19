@@ -1,0 +1,20 @@
+[experiment]
+id = "EXT-801"
+name = "Independent clean-room mathematical reproduction"
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+programme_letter = "H"
+validation_level = "E1"
+parent_studies = ["EV-101", "EV-700"]
+dimensions = ["V1", "V4"]
+
+[evidence]
+public_only = true
+controlled_access_allowed = false
+application_dependent_allowed = false
+synthetic_genomic_data_allowed = false
+
+[execution]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+bar_increment = 0

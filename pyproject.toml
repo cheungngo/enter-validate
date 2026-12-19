@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enter-validate"
-version = "2.0.0"
+version = "3.0.0"
 description = "ENTER-VALIDATE 2.0 — Independent, evidence-driven public-data empirical validation platform for ENTER-Genomics"
 readme = "README.md"
 license = "MIT"

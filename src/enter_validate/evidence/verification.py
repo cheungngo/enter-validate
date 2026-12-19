@@ -205,6 +205,7 @@ def evaluate_gates_from_evidence(
     acceptance_passed: bool | None,
     require_uncertainty: bool = True,
     independent_review_record_present: bool = False,
+    gate_applicability: dict[ValidationGateId, str] | None = None,
 ) -> tuple[tuple[ValidationGateResult, ...], ValidationOutcome]:
     """Derive VAL-01..VAL-16 strictly from verified evidence—zero hard-coded scientific passes."""
     if BAR_INCREMENT != 0:
@@ -294,6 +295,15 @@ def evaluate_gates_from_evidence(
     elif acceptance_passed is None:
         outcome = ValidationOutcome.INCONCLUSIVE
     else:
-        outcome = ValidationOutcome.PASSED
+        # Phase 1 INV-023: Incomplete REQUIRED gates strictly forbid PASSED
+        incomplete_required = False
+        if gate_applicability:
+            gate_map = {g.gate_id: g.status for g in gates}
+            for gid, app in gate_applicability.items():
+                app_val = app.value if hasattr(app, "value") else str(app)
+                if app_val == "REQUIRED" and gate_map.get(gid) != ValidationGateStatus.PASSED:
+                    incomplete_required = True
+                    break
+        outcome = ValidationOutcome.INCONCLUSIVE if incomplete_required else ValidationOutcome.PASSED
 
     return gates, outcome

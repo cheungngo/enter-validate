@@ -180,8 +180,8 @@ def test_ev404_all_36_governance_challenges_and_preregistration_lock() -> None:
     lock = verify_preregistration_lock()
     assert lock["valid"] is True
     gov = run_all_governance_challenges()
-    assert gov["total_challenges"] == 36
-    assert gov["passed_challenges"] == 36
+    assert gov["total_challenges"] == 60
+    assert gov["passed_challenges"] == 60
     assert gov["failed_challenges"] == 0
     assert gov["all_mandatory_passed"] is True
     assert set(gov["evidence_class_breakdown"].keys()) >= {"G0", "G1", "G2", "G3"}

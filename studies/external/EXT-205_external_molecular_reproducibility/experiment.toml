@@ -1,0 +1,20 @@
+[experiment]
+id = "EXT-205"
+name = "External molecular evidence reproducibility"
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+programme_letter = "B"
+validation_level = "E6"
+parent_studies = ["EV-106"]
+dimensions = ["V4"]
+
+[evidence]
+public_only = true
+controlled_access_allowed = false
+application_dependent_allowed = false
+synthetic_genomic_data_allowed = false
+
+[execution]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+bar_increment = 0

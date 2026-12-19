@@ -1,0 +1,22 @@
+name: EV-404 Governance Challenges (GOV-001..036)
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ENTER-Genomics target platform
+        run: |
+          git clone --depth 1 https://github.com/cheungngo/enter-genomics.git /tmp/enter-genomics
+          pip install --no-deps -e /tmp/enter-genomics/packages/* -e /tmp/enter-genomics
+      - name: Install enter-validate
+        run: pip install -e ".[dev]"
+      - name: Execute EV-404 Governance Challenges (GOV-001..036)
+        run: enter-validate run EV-404 --profile governance

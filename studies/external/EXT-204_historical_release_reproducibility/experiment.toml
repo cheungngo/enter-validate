@@ -1,0 +1,20 @@
+[experiment]
+id = "EXT-204"
+name = "Historical release reproducibility"
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+programme_letter = "B"
+validation_level = "E3"
+parent_studies = ["EV-105", "EV-108"]
+dimensions = ["V2", "V4"]
+
+[evidence]
+public_only = true
+controlled_access_allowed = false
+application_dependent_allowed = false
+synthetic_genomic_data_allowed = false
+
+[execution]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+bar_increment = 0

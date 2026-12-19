@@ -1,0 +1,20 @@
+[experiment]
+id = "EXT-502"
+name = "Independent cohort-lineage reconstruction"
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+programme_letter = "E"
+validation_level = "E2"
+parent_studies = ["EV-302", "EV-403"]
+dimensions = ["V3", "V5"]
+
+[evidence]
+public_only = true
+controlled_access_allowed = false
+application_dependent_allowed = false
+synthetic_genomic_data_allowed = false
+
+[execution]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+bar_increment = 0

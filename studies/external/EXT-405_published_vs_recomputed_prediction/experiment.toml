@@ -1,0 +1,20 @@
+[experiment]
+id = "EXT-405"
+name = "Published versus directly recomputed prediction performance"
+programme = "ENTER-VALIDATE"
+version = "3.0.0"
+programme_letter = "D"
+validation_level = "E4"
+parent_studies = ["EV-202", "EV-204"]
+dimensions = ["V2", "V5"]
+
+[evidence]
+public_only = true
+controlled_access_allowed = false
+application_dependent_allowed = false
+synthetic_genomic_data_allowed = false
+
+[execution]
+initial_state = "NOT_STARTED"
+automatic_scientific_pass = false
+bar_increment = 0
